@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HoneyFS — Deception Layer Control</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0b;
+    --bg2: #111114;
+    --bg3: #18181c;
+    --border: #2a2a30;
+    --border2: #3a3a42;
+    --amber: #f5a623;
+    --amber-dim: #7a5112;
+    --amber-glow: rgba(245,166,35,0.12);
+    --green: #22c55e;
+    --green-dim: #14532d;
+    --red: #ef4444;
+    --red-dim: #7f1d1d;
+    --muted: #4a4a55;
+    --text: #d4d4dc;
+    --text-dim: #6b6b78;
+    --font-mono: 'IBM Plex Mono', monospace;
+    --font-sans: 'IBM Plex Sans', sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 1.5;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.03) 2px, rgba(0,0,0,0.03) 4px);
+    pointer-events: none;
+    z-index: 1000;
+  }
+
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    height: 52px;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg2);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--amber);
+  }
+
+  .logo-hex {
+    width: 28px; height: 28px;
+    display: grid; place-items: center;
+    clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+    background: var(--amber);
+    color: var(--bg);
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .tagline {
+    font-size: 11px;
+    font-weight: 300;
+    color: var(--text-dim);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .topbar-right { display: flex; align-items: center; gap: 20px; }
+
+  .status-pill {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 2px;
+    border: 1px solid var(--border2);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: all 0.4s;
+  }
+
+  .status-pill.active { background: rgba(34,197,94,0.08); border-color: var(--green); color: var(--green); }
+  .status-pill.offline { background: rgba(239,68,68,0.08); border-color: var(--red); color: var(--red); }
+
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; animation: pulse 2s ease-in-out infinite; }
+
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+  .clock { font-size: 12px; color: var(--text-dim); font-weight: 300; letter-spacing: 0.05em; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 260px 1fr 300px;
+    height: calc(100vh - 52px);
+  }
+
+  /* ── Sidebar ── */
+  .sidebar {
+    border-right: 1px solid var(--border);
+    background: var(--bg2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .sidebar-section { padding: 16px; border-bottom: 1px solid var(--border); }
+
+  .section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    margin-bottom: 12px;
+  }
+
+  .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+  .stat-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    padding: 10px;
+    border-radius: 2px;
+    transition: border-color 0.2s;
+  }
+
+  .stat-card:hover { border-color: var(--border2); }
+
+  .stat-card.alert {
+    border-color: var(--amber-dim);
+    background: var(--amber-glow);
+    animation: alertPulse 3s ease-in-out infinite;
+  }
+
+  @keyframes alertPulse {
+    0%, 100% { border-color: var(--amber-dim); }
+    50% { border-color: var(--amber); }
+  }
+
+  .stat-num { font-size: 22px; font-weight: 700; line-height: 1; margin-bottom: 4px; transition: all 0.3s; }
+  .stat-num.amber { color: var(--amber); }
+  .stat-num.green { color: var(--green); }
+  .stat-num.red   { color: var(--red); }
+  .stat-num.muted { color: var(--text-dim); }
+
+  .stat-label { font-size: 10px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.1em; }
+
+  .file-tree { flex: 1; overflow-y: auto; padding: 12px 0; }
+  .file-tree::-webkit-scrollbar { width: 4px; }
+  .file-tree::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+
+  .tree-folder {
+    padding: 6px 16px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    user-select: none;
+  }
+
+  .tree-folder:hover { color: var(--text); }
+
+  .tree-item {
+    padding: 5px 16px 5px 28px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    transition: background 0.15s;
+    border-left: 2px solid transparent;
+  }
+
+  .tree-item:hover { background: var(--bg3); }
+  .tree-item.active { background: var(--amber-glow); border-left-color: var(--amber); color: var(--amber); }
+  .tree-item.triggered { background: rgba(239,68,68,0.06); border-left-color: var(--red); }
+
+  .tree-item-name { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  .badge {
+    font-size: 9px; padding: 1px 5px; border-radius: 2px;
+    font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+    flex-shrink: 0; margin-left: 6px;
+  }
+
+  .badge.honey { background: var(--amber-dim); color: var(--amber); }
+  .badge.trig  { background: var(--red-dim); color: var(--red); animation: flashBadge 1.5s ease-in-out infinite; }
+
+  @keyframes flashBadge { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+  /* ── Main ── */
+  .main { overflow-y: auto; background: var(--bg); }
+  .main::-webkit-scrollbar { width: 4px; }
+  .main::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+
+  .main-header {
+    padding: 24px 28px 0;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .main-title { font-size: 18px; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 4px; }
+  .main-subtitle { font-size: 11px; color: var(--text-dim); font-family: var(--font-sans); }
+
+  .btn {
+    display: flex; align-items: center; gap: 6px;
+    padding: 7px 14px;
+    border: 1px solid var(--border2);
+    background: var(--bg3);
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 11px; font-weight: 500;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    border-radius: 2px; cursor: pointer; transition: all 0.2s;
+  }
+
+  .btn:hover { border-color: var(--amber); color: var(--amber); }
+  .btn.primary { background: var(--amber); color: var(--bg); border-color: var(--amber); }
+  .btn.primary:hover { background: #d4911e; border-color: #d4911e; color: var(--bg); }
+  .btn-row { display: flex; gap: 8px; }
+
+  /* Alert banner */
+  .alert-banner {
+    margin: 20px 28px 0;
+    padding: 12px 16px;
+    background: rgba(239,68,68,0.08);
+    border: 1px solid var(--red);
+    border-radius: 2px;
+    display: none;  /* hidden until a real alert fires */
+    align-items: center;
+    gap: 12px;
+  }
+
+  .alert-banner.visible { display: flex; animation: slideIn 0.4s ease; }
+
+  @keyframes slideIn { from { transform: translateY(-8px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+  .alert-icon { color: var(--red); font-size: 18px; flex-shrink: 0; }
+  .alert-text strong { color: var(--red); font-size: 12px; display: block; margin-bottom: 2px; }
+  .alert-text span { font-size: 11px; color: var(--text-dim); font-family: var(--font-sans); }
+  .alert-time { margin-left: auto; font-size: 11px; color: var(--text-dim); flex-shrink: 0; }
+
+  /* Token grid */
+  .section-wrapper { padding: 20px 28px; }
+
+  .token-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+  }
+
+  .token-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    padding: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .token-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--amber);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s;
+  }
+
+  .token-card:hover { border-color: var(--border2); }
+  .token-card:hover::before { transform: scaleX(1); }
+
+  .token-card.triggered-card { border-color: var(--red); background: rgba(239,68,68,0.05); }
+  .token-card.triggered-card::before { background: var(--red); transform: scaleX(1); }
+  .token-card.triggered-card .token-filename { color: var(--red); }
+
+  .token-filename { font-size: 13px; font-weight: 600; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .token-path { font-size: 10px; color: var(--text-dim); margin-bottom: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .token-meta { display: flex; align-items: center; justify-content: space-between; font-size: 10px; color: var(--text-dim); }
+  .token-type { display: flex; align-items: center; gap: 4px; }
+  .type-icon { font-size: 12px; }
+
+  .token-status { display: flex; align-items: center; gap: 4px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; }
+  .token-status.quiet { color: var(--green); }
+  .token-status.triggered-status { color: var(--red); }
+  .token-status-dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+  .triggered-status .token-status-dot { animation: pulse 1s ease-in-out infinite; }
+
+  /* Timeline */
+  .timeline { margin-top: 12px; display: flex; flex-direction: column; gap: 1px; }
+
+  .timeline-item {
+    display: grid;
+    grid-template-columns: 140px 1fr auto;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    background: var(--bg2);
+    border-left: 2px solid var(--border);
+    font-size: 11px;
+    transition: all 0.2s;
+    animation: slideIn 0.3s ease;
+  }
+
+  .timeline-item:hover { border-left-color: var(--amber); background: var(--bg3); }
+  .timeline-item.trig-event { border-left-color: var(--red); background: rgba(239,68,68,0.04); }
+
+  .timeline-ts { color: var(--text-dim); font-weight: 300; white-space: nowrap; }
+  .timeline-msg { color: var(--text); }
+  .timeline-msg .highlight { color: var(--amber); font-weight: 600; }
+  .timeline-item.trig-event .timeline-msg .highlight { color: var(--red); }
+  .timeline-source {
+    font-size: 10px; color: var(--text-dim);
+    background: var(--bg3); border: 1px solid var(--border);
+    padding: 2px 7px; border-radius: 2px; white-space: nowrap;
+  }
+
+  /* Right panel */
+  .right-panel {
+    border-left: 1px solid var(--border);
+    background: var(--bg2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .panel-header {
+    padding: 16px;
+    border-bottom: 1px solid var(--border);
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--text-dim);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+
+  .panel-count {
+    background: var(--red-dim);
+    color: var(--red);
+    font-size: 10px; font-weight: 700;
+    padding: 1px 6px; border-radius: 2px;
+  }
+
+  .alerts-list { flex: 1; overflow-y: auto; padding: 8px 0; }
+  .alerts-list::-webkit-scrollbar { width: 4px; }
+  .alerts-list::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+
+  .alert-item {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    transition: background 0.15s;
+    position: relative;
+    animation: slideIn 0.3s ease;
+  }
+
+  .alert-item:hover { background: var(--bg3); }
+
+  .alert-item.unread::after {
+    content: '';
+    position: absolute;
+    left: 6px; top: 50%;
+    transform: translateY(-50%);
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: var(--red);
+  }
+
+  .alert-item-file { font-size: 12px; font-weight: 600; color: var(--red); margin-bottom: 4px; }
+  .alert-item-detail { font-size: 11px; color: var(--text-dim); font-family: var(--font-sans); margin-bottom: 6px; line-height: 1.4; }
+  .alert-item-meta { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); }
+  .alert-item-meta span { font-family: var(--font-mono); }
+
+  .empty-state {
+    padding: 32px 16px;
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 11px;
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  /* Chart */
+  .mini-chart { padding: 16px; border-top: 1px solid var(--border); }
+
+  .chart-bars { display: flex; align-items: flex-end; gap: 3px; height: 48px; margin-top: 10px; }
+
+  .bar {
+    flex: 1; background: var(--border2); border-radius: 1px;
+    transition: background 0.2s; cursor: pointer;
+  }
+
+  .bar:hover { background: var(--amber-dim); }
+  .bar.active { background: var(--amber); }
+  .bar.alert-bar { background: var(--red-dim); }
+  .bar.alert-bar:hover, .bar.alert-bar.active { background: var(--red); }
+
+  .chart-labels { display: flex; justify-content: space-between; margin-top: 6px; font-size: 9px; color: var(--muted); letter-spacing: 0.06em; }
+
+  /* Modal */
+  .modal-overlay {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 100;
+    display: none; place-items: center;
+    backdrop-filter: blur(2px);
+  }
+
+  .modal-overlay.open { display: grid; }
+
+  .modal {
+    background: var(--bg2);
+    border: 1px solid var(--border2);
+    border-radius: 2px;
+    width: 480px;
+    max-height: 80vh;
+    overflow-y: auto;
+    animation: modalIn 0.25s ease;
+  }
+
+  @keyframes modalIn { from { transform: translateY(-16px) scale(0.97); opacity: 0; } to { transform: translateY(0) scale(1); opacity: 1; } }
+
+  .modal-head {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+
+  .modal-title { font-size: 14px; font-weight: 700; letter-spacing: 0.05em; }
+
+  .modal-close {
+    background: none; border: none; color: var(--text-dim);
+    cursor: pointer; font-size: 18px; line-height: 1;
+    font-family: var(--font-mono); transition: color 0.2s;
+  }
+
+  .modal-close:hover { color: var(--text); }
+
+  .modal-body { padding: 24px; }
+
+  .form-group { margin-bottom: 16px; }
+
+  .form-label {
+    display: block; font-size: 10px; font-weight: 600;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--text-dim); margin-bottom: 6px;
+  }
+
+  .form-input, .form-select {
+    width: 100%;
+    background: var(--bg3);
+    border: 1px solid var(--border2);
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 12px; padding: 8px 12px;
+    border-radius: 2px; outline: none; transition: border-color 0.2s;
+  }
+
+  .form-input:focus, .form-select:focus { border-color: var(--amber); }
+  .form-select option { background: var(--bg3); }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+  .toggle-row {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 0; border-bottom: 1px solid var(--border);
+  }
+
+  .toggle-label { font-size: 12px; color: var(--text); }
+  .toggle-sub { font-size: 10px; color: var(--text-dim); margin-top: 2px; font-family: var(--font-sans); }
+
+  .toggle { position: relative; width: 32px; height: 18px; flex-shrink: 0; margin-left: 12px; }
+  .toggle input { opacity: 0; width: 0; height: 0; }
+
+  .slider {
+    position: absolute; inset: 0;
+    background: var(--border2); border-radius: 9px;
+    cursor: pointer; transition: background 0.2s;
+  }
+
+  .slider::before {
+    content: '';
+    position: absolute;
+    width: 12px; height: 12px; left: 3px; top: 3px;
+    border-radius: 50%; background: var(--text-dim); transition: all 0.2s;
+  }
+
+  .toggle input:checked + .slider { background: var(--amber); }
+  .toggle input:checked + .slider::before { transform: translateX(14px); background: var(--bg); }
+
+  .modal-footer {
+    padding: 16px 24px;
+    border-top: 1px solid var(--border);
+    display: flex; justify-content: flex-end; gap: 8px;
+  }
+
+  .tree-icon { font-size: 13px; margin-right: 2px; }
+  .add-token-row { padding: 12px 16px; border-top: 1px solid var(--border); }
+
+  .api-badge {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 2px;
+    border: 1px solid var(--border2);
+    color: var(--text-dim);
+    font-family: var(--font-mono);
+  }
+
+  .api-badge.live { border-color: var(--green); color: var(--green); background: rgba(34,197,94,0.06); }
+  .api-badge.demo { border-color: var(--amber-dim); color: var(--amber); }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo">
+    <div class="logo-hex">H</div>
+    HoneyFS
+    <span class="tagline">/ Deception Layer Control</span>
+  </div>
+  <div class="topbar-right">
+    <span class="api-badge" id="apiBadge">⬤ Connecting...</span>
+    <div class="status-pill active" id="statusPill"><div class="dot"></div> Active</div>
+    <div class="clock" id="clock">--:--:-- UTC</div>
+  </div>
+</div>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="sidebar-section">
+      <div class="section-label">System Overview</div>
+      <div class="stat-grid">
+        <!-- IDs used by JS to update from API -->
+        <div class="stat-card"><div class="stat-num green" id="statDeployed">—</div><div class="stat-label">Deployed</div></div>
+        <div class="stat-card alert"><div class="stat-num red" id="statBreaches">—</div><div class="stat-label">Breaches</div></div>
+        <div class="stat-card"><div class="stat-num amber" id="statTotal">—</div><div class="stat-label">Total Events</div></div>
+        <div class="stat-card"><div class="stat-num muted" id="statUptime">—</div><div class="stat-label">Uptime</div></div>
+      </div>
+    </div>
+
+    <div class="file-tree" id="fileTree">
+      <!-- Populated by JS from API events -->
+      <div class="empty-state" id="treeEmpty" style="padding:20px;text-align:center;font-size:11px;color:var(--text-dim);">
+        No tokens detected yet.<br>Start monitor_complete.py first.
+      </div>
+    </div>
+
+    <div class="add-token-row">
+      <button class="btn" style="width:100%" onclick="openModal()">+ Deploy New Token</button>
+    </div>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+    <div class="main-header">
+      <div>
+        <div class="main-title">Token Overview</div>
+        <div class="main-subtitle" id="mainSubtitle">Waiting for backend…</div>
+      </div>
+      <div class="btn-row">
+        <button class="btn primary" onclick="openModal()">+ Deploy Tokens</button>
+      </div>
+    </div>
+
+    <!-- Alert banner — hidden until a real alert fires -->
+    <div class="alert-banner" id="alertBanner">
+      <div class="alert-icon">⚠</div>
+      <div class="alert-text">
+        <strong id="bannerTitle">BREACH DETECTED</strong>
+        <span id="bannerDetail">—</span>
+      </div>
+      <div class="alert-time" id="bannerTime">—</div>
+    </div>
+
+    <!-- Token cards -->
+    <div class="section-wrapper">
+      <div class="section-label">Active Tokens</div>
+      <div class="token-grid" id="tokenGrid">
+        <div class="empty-state" id="gridEmpty" style="grid-column:1/-1;padding:40px;text-align:center;font-size:11px;color:var(--text-dim);">
+          No events logged yet. Waiting for backend…
+        </div>
+      </div>
+    </div>
+
+    <!-- Activity log -->
+    <div class="section-wrapper">
+      <div class="section-label">Activity Log</div>
+      <div class="timeline" id="timeline">
+        <div class="empty-state" id="timelineEmpty" style="text-align:center;padding:24px;color:var(--text-dim);font-size:11px;">
+          No activity yet.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right panel -->
+  <div class="right-panel">
+    <div class="panel-header">
+      Live Alerts
+      <span class="panel-count" id="panelCount">0</span>
+    </div>
+
+    <div class="alerts-list" id="alertsList">
+      <div class="empty-state" id="alertsEmpty">
+        No alerts yet.<br>All honeytokens quiet.
+      </div>
+    </div>
+
+    <div class="mini-chart">
+      <div class="section-label">Activity — Last 14 Days</div>
+      <div class="chart-bars" id="chartBars"></div>
+      <div class="chart-labels" id="chartLabels"></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Deploy modal -->
+<div class="modal-overlay" id="modalOverlay" onclick="handleOverlayClick(event)">
+  <div class="modal">
+    <div class="modal-head">
+      <div class="modal-title">Deploy Honeytoken</div>
+      <button class="modal-close" onclick="closeModal()">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label class="form-label">Filename</label>
+        <input class="form-input" type="text" placeholder="e.g. api_keys.json" id="tokenName">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Target Path</label>
+        <input class="form-input" type="text" placeholder="e.g. /var/app/config/" id="tokenPath">
+      </div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label">File Type</label>
+          <select class="form-select">
+            <option>Auto-detect</option>
+            <option>Credentials</option>
+            <option>Config / YAML</option>
+            <option>Database dump</option>
+            <option>Spreadsheet</option>
+            <option>Key file</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Bait Level</label>
+          <select class="form-select">
+            <option>Realistic (recommended)</option>
+            <option>Minimal (empty)</option>
+            <option>Elaborate (synth data)</option>
+          </select>
+        </div>
+      </div>
+      <div class="section-label" style="margin-bottom:12px">Alert Options</div>
+      <div class="toggle-row">
+        <div><div class="toggle-label">Real-time email alert</div><div class="toggle-sub">Send immediate notification on trigger</div></div>
+        <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+      </div>
+      <div class="toggle-row">
+        <div><div class="toggle-label">Webhook / SIEM integration</div><div class="toggle-sub">POST trigger payload to configured endpoint</div></div>
+        <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+      </div>
+      <div class="toggle-row">
+        <div><div class="toggle-label">Capture attacker fingerprint</div><div class="toggle-sub">Log IP, user, PID, and syscall trace</div></div>
+        <label class="toggle"><input type="checkbox" checked><span class="slider"></span></label>
+      </div>
+      <div class="toggle-row">
+        <div><div class="toggle-label">Auto-isolate on trigger</div><div class="toggle-sub">Quarantine source process via cgroup</div></div>
+        <label class="toggle"><input type="checkbox"><span class="slider"></span></label>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn" onclick="closeModal()">Cancel</button>
+      <button class="btn primary" onclick="deployToken()">Deploy Token</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════
+//  CONFIG
+// ═══════════════════════════════════════════
+const API = "http://localhost:5050/api";
+const POLL_INTERVAL = 3000;   // ms between API polls
+const BREACH_TYPES  = new Set(["OPENED", "MODIFIED", "DELETED", "MOVED"]);
+
+// ═══════════════════════════════════════════
+//  STATE
+// ═══════════════════════════════════════════
+let knownEventIds  = new Set();   // prevent duplicate rendering
+let seenFilepaths  = new Set();   // for file tree deduplication
+let seenTokenCards = new Set();   // for token grid deduplication
+let backendOnline  = false;
+let totalBreaches  = 0;
+
+// ═══════════════════════════════════════════
+//  CLOCK
+// ═══════════════════════════════════════════
+function updateClock() {
+  const n = new Date();
+  const pad = v => String(v).padStart(2,'0');
+  document.getElementById('clock').textContent =
+    `${pad(n.getUTCHours())}:${pad(n.getUTCMinutes())}:${pad(n.getUTCSeconds())} UTC`;
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+// ═══════════════════════════════════════════
+//  API — FETCH + RENDER LOOP
+// ═══════════════════════════════════════════
+async function fetchEvents() {
+  try {
+    const res  = await fetch(`${API}/events`, { signal: AbortSignal.timeout(4000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+
+    setOnline(true);
+    updateStats(data);
+
+    // Process each event — newest first from API
+    data.events.forEach(evt => {
+      if (knownEventIds.has(evt.id)) return;
+      knownEventIds.add(evt.id);
+
+      renderTimelineEntry(evt);
+      renderTokenCard(evt);
+      renderFileTreeItem(evt);
+
+      if (BREACH_TYPES.has(evt.event_type)) {
+        renderAlertCard(evt);
+        updateAlertBanner(evt);
+      }
+    });
+
+    // Update alert counter
+    totalBreaches = data.total_breaches ?? 0;
+    document.getElementById('statBreaches').textContent = totalBreaches;
+    document.getElementById('panelCount').textContent   = totalBreaches;
+
+    // Clear empty states if we have data
+    if (data.events.length > 0) {
+      document.getElementById('gridEmpty')?.remove();
+      document.getElementById('timelineEmpty')?.remove();
+      document.getElementById('treeEmpty')?.remove();
+      document.getElementById('alertsEmpty')?.remove();
+    }
+
+    updateChart(data.events);
+
+  } catch (e) {
+    setOnline(false);
+    console.warn("Backend unreachable:", e.message);
+  }
+}
+
+// ═══════════════════════════════════════════
+//  ONLINE / OFFLINE indicator
+// ═══════════════════════════════════════════
+function setOnline(online) {
+  if (online === backendOnline) return;
+  backendOnline = online;
+
+  const badge = document.getElementById('apiBadge');
+  const pill  = document.getElementById('statusPill');
+
+  if (online) {
+    badge.textContent = '⬤ Live';
+    badge.className   = 'api-badge live';
+    pill.className    = 'status-pill active';
+    pill.innerHTML    = '<div class="dot"></div> Active';
+  } else {
+    badge.textContent = '⬤ Offline';
+    badge.className   = 'api-badge demo';
+    pill.className    = 'status-pill offline';
+    pill.innerHTML    = '<div class="dot"></div> Offline';
+  }
+}
+
+// ═══════════════════════════════════════════
+//  STAT CARDS
+// ═══════════════════════════════════════════
+function updateStats(data) {
+  setNum('statDeployed', data.deployed ?? '—');
+  setNum('statTotal',    data.total_events ?? '—');
+  setNum('statUptime',   data.stats?.uptime ?? '—');
+
+  document.getElementById('mainSubtitle').textContent =
+    `${data.deployed ?? 0} honeytokens deployed · ${data.total_breaches ?? 0} breach events`;
+}
+
+function setNum(id, val) {
+  const el = document.getElementById(id);
+  if (el && el.textContent !== String(val)) el.textContent = val;
+}
+
+// ═══════════════════════════════════════════
+//  TIMELINE
+// ═══════════════════════════════════════════
+function renderTimelineEntry(evt) {
+  const tl     = document.getElementById('timeline');
+  const isHit  = BREACH_TYPES.has(evt.event_type);
+  const ts     = evt.timestamp.split('T')[1] ?? evt.timestamp;
+  const fname  = evt.filepath.split('/').pop();
+  const user   = evt.accessor?.username ?? 'unknown';
+
+  const el = document.createElement('div');
+  el.className = `timeline-item${isHit ? ' trig-event' : ''}`;
+  el.innerHTML = `
+    <span class="timeline-ts">${ts} UTC</span>
+    <span class="timeline-msg">
+      <span class="highlight">${evt.event_type}</span>
+      — ${fname} by ${user}
+    </span>
+    <span class="timeline-source">${evt.event_type}</span>`;
+
+  tl.insertBefore(el, tl.firstChild);
+}
+
+// ═══════════════════════════════════════════
+//  TOKEN CARDS  (one card per unique file)
+// ═══════════════════════════════════════════
+function renderTokenCard(evt) {
+  const fp = evt.filepath;
+  if (seenTokenCards.has(fp)) {
+    // If it was quiet and now triggered, flip the card
+    if (BREACH_TYPES.has(evt.event_type)) {
+      const existing = document.querySelector(`[data-filepath="${CSS.escape(fp)}"]`);
+      if (existing && !existing.classList.contains('triggered-card')) {
+        existing.classList.add('triggered-card');
+        existing.querySelector('.token-status').className = 'token-status triggered-status';
+        existing.querySelector('.token-status').innerHTML =
+          '<div class="token-status-dot"></div> Triggered';
+        existing.querySelector('.token-filename').style.color = 'var(--red)';
+      }
+    }
+    return;
+  }
+  seenTokenCards.add(fp);
+
+  const grid     = document.getElementById('tokenGrid');
+  const fname    = fp.split('/').pop();
+  const dir      = fp.substring(0, fp.lastIndexOf('/') + 1);
+  const isHit    = BREACH_TYPES.has(evt.event_type);
+  const ext      = fname.split('.').pop().toLowerCase();
+  const icon     = extIcon(ext);
+
+  const card = document.createElement('div');
+  card.className  = `token-card${isHit ? ' triggered-card' : ''}`;
+  card.dataset.filepath = fp;
+  card.innerHTML = `
+    <div class="token-filename">${fname}</div>
+    <div class="token-path">${dir}</div>
+    <div class="token-meta">
+      <div class="token-type"><span class="type-icon">${icon}</span> ${ext}</div>
+      <div class="token-status ${isHit ? 'triggered-status' : 'quiet'}">
+        <div class="token-status-dot"></div>
+        ${isHit ? 'Triggered' : 'Quiet'}
+      </div>
+    </div>`;
+
+  grid.insertBefore(card, grid.firstChild);
+}
+
+// ═══════════════════════════════════════════
+//  FILE TREE
+// ═══════════════════════════════════════════
+function renderFileTreeItem(evt) {
+  const fp = evt.filepath;
+  if (seenFilepaths.has(fp)) {
+    // Update badge if now triggered
+    if (BREACH_TYPES.has(evt.event_type)) {
+      const existing = document.querySelector(`.tree-item[data-fp="${CSS.escape(fp)}"]`);
+      if (existing) {
+        existing.classList.add('triggered');
+        const badge = existing.querySelector('.badge');
+        if (badge) { badge.textContent = 'TRIG'; badge.className = 'badge trig'; }
+      }
+    }
+    return;
+  }
+  seenFilepaths.add(fp);
+
+  const tree  = document.getElementById('fileTree');
+  const fname = fp.split('/').pop();
+  const isHit = BREACH_TYPES.has(evt.event_type);
+  const icon  = extIcon(fname.split('.').pop().toLowerCase());
+
+  const item = document.createElement('div');
+  item.className = `tree-item${isHit ? ' triggered' : ''}`;
+  item.dataset.fp = fp;
+  item.title = fp;
+  item.innerHTML = `
+    <span class="tree-icon">${icon}</span>
+    <span class="tree-item-name">${fname}</span>
+    <span class="badge ${isHit ? 'trig' : 'honey'}">${isHit ? 'TRIG' : 'HONEY'}</span>`;
+
+  tree.appendChild(item);
+}
+
+// ═══════════════════════════════════════════
+//  ALERT CARDS (right panel — breach only)
+// ═══════════════════════════════════════════
+function renderAlertCard(evt) {
+  const list  = document.getElementById('alertsList');
+  const fname = evt.filepath.split('/').pop();
+  const ts    = (evt.timestamp.split('T')[1] ?? evt.timestamp).substring(0, 8);
+  const user  = evt.accessor?.username ?? 'unknown';
+  const proc  = evt.accessor?.process  ?? 'unknown';
+  const pid   = evt.accessor?.pid      ?? '?';
+  const host  = evt.accessor?.hostname ?? evt.filepath;
+
+  const el = document.createElement('div');
+  el.className = 'alert-item unread';
+  el.innerHTML = `
+    <div class="alert-item-file">⚠ ${fname}</div>
+    <div class="alert-item-detail">
+      <strong>${evt.event_type}</strong> by <code>${user}</code>
+      · process <code>${proc}</code> (PID ${pid})
+    </div>
+    <div class="alert-item-meta">
+      <span>${host}</span><span>${ts} UTC</span>
+    </div>`;
+
+  list.insertBefore(el, list.firstChild);
+}
+
+// ═══════════════════════════════════════════
+//  ALERT BANNER (top of main panel)
+// ═══════════════════════════════════════════
+function updateAlertBanner(evt) {
+  const fname = evt.filepath.split('/').pop();
+  const user  = evt.accessor?.username ?? 'unknown';
+  const ts    = (evt.timestamp.split('T')[1] ?? evt.timestamp).substring(0,8);
+
+  document.getElementById('bannerTitle').textContent  = `BREACH DETECTED — ${evt.filepath}`;
+  document.getElementById('bannerDetail').innerHTML   =
+    `${evt.event_type} by <code>${user}</code> · ${evt.accessor?.hostname ?? '—'} · Severity: ${evt.severity}`;
+  document.getElementById('bannerTime').textContent   = ts;
+
+  const banner = document.getElementById('alertBanner');
+  banner.classList.remove('visible');
+  void banner.offsetHeight;   // force reflow to restart animation
+  banner.classList.add('visible');
+}
+
+// ═══════════════════════════════════════════
+//  CHART  (last 14 days from event timestamps)
+// ═══════════════════════════════════════════
+function updateChart(events) {
+  const barsEl   = document.getElementById('chartBars');
+  const labelsEl = document.getElementById('chartLabels');
+  if (!barsEl || barsEl.children.length > 0) return;  // only build once
+
+  // Build day buckets
+  const days = [];
+  for (let i = 13; i >= 0; i--) {
+    const d = new Date();
+    d.setUTCDate(d.getUTCDate() - i);
+    days.push({ date: d.toISOString().split('T')[0], count: 0 });
+  }
+
+  events.forEach(evt => {
+    if (!BREACH_TYPES.has(evt.event_type)) return;
+    const day = evt.timestamp.split('T')[0];
+    const bucket = days.find(d => d.date === day);
+    if (bucket) bucket.count++;
+  });
+
+  const maxV = Math.max(...days.map(d => d.count), 1);
+
+  days.forEach((d, i) => {
+    const bar = document.createElement('div');
+    bar.className = `bar${d.count > 0 ? ' alert-bar' : ''}${i === days.length-1 ? ' active' : ''}`;
+    bar.style.height = d.count === 0 ? '4px' : `${Math.round((d.count / maxV) * 48)}px`;
+    bar.title = `${d.date}: ${d.count} event${d.count !== 1 ? 's' : ''}`;
+    barsEl.appendChild(bar);
+  });
+
+  // Labels: first, mid, late, today
+  [days[0], days[4], days[9], days[13]].forEach(d => {
+    const label = document.createElement('span');
+    const date  = new Date(d.date);
+    label.textContent = i === 13 ? 'Today'
+      : `${date.toLocaleString('en',{month:'short'})} ${date.getUTCDate()}`;
+    labelsEl.appendChild(label);
+  });
+}
+
+// ═══════════════════════════════════════════
+//  HELPERS
+// ═══════════════════════════════════════════
+function extIcon(ext) {
+  const map = {
+    txt: '📄', json: '🔐', yml: '📄', yaml: '📄', env: '⚙️',
+    key: '🔑', pem: '🔑', sh: '⚡', xlsx: '📊', csv: '💰',
+    sql: '🗄️', conf: '📋', md: '📄', zip: '📦',
+  };
+  return map[ext] ?? '📄';
+}
+
+// ═══════════════════════════════════════════
+//  MODAL
+// ═══════════════════════════════════════════
+function openModal()  { document.getElementById('modalOverlay').classList.add('open'); }
+function closeModal() { document.getElementById('modalOverlay').classList.remove('open'); }
+function handleOverlayClick(e) { if (e.target.id === 'modalOverlay') closeModal(); }
+
+function deployToken() {
+  const name = document.getElementById('tokenName').value.trim();
+  const path = document.getElementById('tokenPath').value.trim();
+  if (!name) { document.getElementById('tokenName').focus(); return; }
+
+  const fullPath = (path || '/home/user/') + name;
+  const ts = new Date().toISOString();
+
+  // Optimistic UI update
+  const fakeEvt = {
+    id: `UI-${Date.now()}`,
+    timestamp: ts,
+    event_type: 'CREATED',
+    filepath: fullPath,
+    severity: 'LOW',
+    accessor: { username: 'you', process: 'dashboard', pid: '—', hostname: 'localhost' }
+  };
+
+  renderTokenCard(fakeEvt);
+  renderTimelineEntry(fakeEvt);
+  renderFileTreeItem(fakeEvt);
+
+  document.getElementById('gridEmpty')?.remove();
+  document.getElementById('timelineEmpty')?.remove();
+  document.getElementById('treeEmpty')?.remove();
+
+  closeModal();
+  document.getElementById('tokenName').value = '';
+  document.getElementById('tokenPath').value = '';
+}
+
+// ═══════════════════════════════════════════
+//  START POLLING
+// ═══════════════════════════════════════════
+fetchEvents();
+setInterval(fetchEvents, POLL_INTERVAL);
+</script>
+</body>
+</html>

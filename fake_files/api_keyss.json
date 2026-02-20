@@ -1,0 +1,58 @@
+{
+  "_metadata": {
+    "company": "Sigma Solutions",
+    "environment": "production",
+    "last_rotated": "2025-12-19",
+    "rotation_due": "2026-08-01",
+    "owner": "benjamin.jones@company.com",
+    "classification": "SECRET"
+  },
+  "database": {
+    "primary": {
+      "host": "db-prod.sigma-solutions.internal",
+      "port": 5432,
+      "name": "production_db",
+      "username": "prod_admin",
+      "password": "LcujJLE@fbpanKcw",
+      "ssl": true
+    },
+    "replica": {
+      "host": "db-replica.sigma-solutions.internal",
+      "port": 5432,
+      "username": "readonly_user",
+      "password": "qE8Xm6bykE9M27"
+    }
+  },
+  "aws": {
+    "access_key_id": "AKIA1D0E49C31E4A1DF5",
+    "secret_access_key": "43da2a0292e848bb2e51ad7c9d6106157e1ef71c",
+    "region": "ap-southeast-1",
+    "s3_bucket": "sigma-solutions-prod-storage",
+    "cloudfront_key": "732535fe5bc395847d649cd25a2620bc"
+  },
+  "payment": {
+    "stripe": {
+      "public_key": "pk_live_9b911e1040efa3da61b8410b",
+      "secret_key": "sk_live_2c2929c7a71dec2edaaeb57128766720",
+      "webhook_secret": "whsec_770b28ed94f684be95c54d15d8d0d4fc"
+    },
+    "paypal": {
+      "client_id": "1e7786fa2462056f4283dceb09399fee884875b9",
+      "client_secret": "1f8e27e93e7a70ed557c0e3e633de93a0a0396a6",
+      "environment": "production"
+    }
+  },
+  "services": {
+    "sendgrid_api_key": "SG.eb397931a63ff864d51ebf.0736e5079248e63f01f311966ad65b35f92b8d00",
+    "twilio_account_sid": "AC9fb86dd6962390dc70b2f87bbe4373f3",
+    "twilio_auth_token": "bb956bf32815fb83e1204e294ca98d2aa23d00bc",
+    "slack_bot_token": "xoxb-47820-45668-6523a57fc89514a2f11a4ba0",
+    "github_token": "ghp_ad56a587d6da7f3d6b342775656bc022eb8d",
+    "google_oauth_secret": "ca2548425564bae8307a3ce503a6afbd25b",
+    "jwt_secret": "55f2eadc91aafcca824fdc327c4fc00b7ebf19c7968f2199944a9bbcee8166bc"
+  },
+  "monitoring": {
+    "datadog_api_key": "71f665df5fa5dba247e04a2c3ef5f194",
+    "sentry_dsn": "https://634d5284a82150a5adb93fe064c85c94@o842368.ingest.sentry.io/5205800"
+  }
+}

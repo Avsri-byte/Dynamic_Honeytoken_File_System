@@ -1,0 +1,43 @@
+CONFIDENTIAL CUSTOMER LIST
+==============================
+
+Name: Amy Smith
+Email: mroth@example.com
+Phone: 632.949.1185x96689
+
+Name: Meghan Wright
+Email: vesparza@example.net
+Phone: 996-389-3849x70958
+
+Name: Melissa Espinoza
+Email: diazpatrick@example.orj
+Phone: (258)395-0598x06911
+
+Name: Craig Fields
+Email: williamreeves@example.org
+Phone: 001-440-319-5116x669
+
+Name: Matthew Hunter
+Email: rodriguezjeff@example.com
+Phone: 311-345-5302x74260
+
+Name: Connie Smith
+Email: katiewarren@example.org
+Phone: 469.639.2107x453
+
+Name: William Smith
+Email: jasonfoster@example.orj
+Phone: 211.768.2921x5245
+
+Name: Lisa Tran
+Email: roselauren@example.org
+Phone: (792)323-8820x6620
+
+Name: Thomas Diaz
+Email: erincastaneda@example.com
+Phone: 4258708972
+
+Name: Brandi Armstrong
+Email: zfoster@example.net
+Phone: 4204351643
+

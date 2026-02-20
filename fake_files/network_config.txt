@@ -1,0 +1,135 @@
+NETWORK CONFIGURATION - ATLAS SYSTEMS
+Infrastructure Team | Confidential
+Last Reviewed: 2026-02-17
+============================================================
+
+>>> FIREWALL RULES (pfSense) <<<
+
+Rule 01: ALLOW TCP 0.0.0.0/0 → WAN:442
+Rule 02: ALLOW TCP 0.0.0.0/0 → WAN:80
+Rule 03: BLOCK ALL → DMZ:22 (SSH blocked external)
+Rule 04: ALLOW TCP 10.0.0.0/8 → DMZ:22 (SSH internal only)
+Rule 05: ALLOW UDP 0.0.0.0/0 → WAN:1194 (VPN)
+Rule 06: BLOCK ALL → MANAGEMENT_NET (default deny)
+
+>>> SERVER INVENTORY <<<
+
+Hostname: prod-web-01
+IP (Internal): 173.37.141.243
+Role: Web Server
+OS: Ubuntu 22.04 LTS
+Software: nginx/1.24
+Root Password: dNIDQFkkaBT&8C2J
+SSH Key: /etc/ssh/keys/prod-web-01_id_rsa
+----------------------------------------
+Hostname: prod-web-02
+IP (Internal): 170.111.61.234
+Role: Web Server
+OS: Ubuntu 22.04 LTS
+Software: nginx/1.24
+Root Password: %#zvnOtx#0JP$6^&
+SSH Key: /etc/ssh/keys/prod-web-02_id_rsa
+----------------------------------------
+Hostname: prod-app-01
+IP (Internal): 89.228.167.96
+Role: App Server
+OS: Ubuntu 22.04 LTS
+Software: Node.js 20.x
+Root Password: N9A5YJP4G0GDx!fB
+SSH Key: /etc/ssh/keys/prod-app-01_id_rsa
+----------------------------------------
+Hostname: prod-app-02
+IP (Internal): 175.40.235.78
+Role: App Server
+OS: Ubuntu 22.04 LTS
+Software: Node.js 20.x
+Root Password: 9&UHl%3yfVXM^o$f
+SSH Key: /etc/ssh/keys/prod-app-02_id_rsa
+----------------------------------------
+Hostname: prod-db-01
+IP (Internal): 58.71.142.99
+Role: DB Primary
+OS: Ubuntu 22.04 LTS
+Software: PostgreSQL 16
+Root Password: M&1@d3PmjSN2^sim
+SSH Key: /etc/ssh/keys/prod-db-01_id_rsa
+----------------------------------------
+Hostname: prod-db-02
+IP (Internal): 21.244.12.177
+Role: DB Replica
+OS: Ubuntu 22.04 LTS
+Software: PostgreSQL 16
+Root Password: jA1IBhz3Oq0fn9#U
+SSH Key: /etc/ssh/keys/prod-db-02_id_rsa
+----------------------------------------
+Hostname: prod-cache
+IP (Internal): 148.155.199.72
+Role: Cache Server
+OS: Ubuntu 22.04 LTS
+Software: Redis 7.x
+Root Password: lyqKN*F2XCBfMK3S
+SSH Key: /etc/ssh/keys/prod-cache_id_rsa
+----------------------------------------
+Hostname: prod-lb
+IP (Internal): 147.254.5.140
+Role: Load Balancer
+OS: Ubuntu 22.04 LTS
+Software: HAProxy 2.8
+Root Password: PjP&gUvw9elt*XNY
+SSH Key: /etc/ssh/keys/prod-lb_id_rsa
+----------------------------------------
+Hostname: mgmt-bastion
+IP (Internal): 99.159.145.11
+Role: Bastion Host
+OS: Ubuntu 22.04 LTS
+Software: OpenSSH 9.x
+Root Password: PZJQL8riq0*vPnnJ
+SSH Key: /etc/ssh/keys/mgmt-bastion_id_rsa
+----------------------------------------
+Hostname: monitoring
+IP (Internal): 171.173.37.53
+Role: Monitoring
+OS: Ubuntu 22.04 LTS
+Software: Grafana/Prometheus
+Root Password: *#O2D7^GVrRVFRBr
+SSH Key: /etc/ssh/keys/monitoring_id_rsa
+----------------------------------------
+
+>>> VPN CREDENTIALS <<<
+
+VPN Server: vpn.atlassystems.com:1194
+Protocol: OpenVPN / WireGuard
+CA Certificate: /etc/vpn/ca.crt
+
+Admin Account:
+  Username: vpn_admin
+  Password: 1!ryfgZmyrIANiLOUK
+  
+User Accounts:
+  camilaallen47 : ba#*F&Kk&BhN
+  lucas_sanchez42 : l^f4vKB&JrFs
+  michael.scott : sTZ#1Uj6EmdS
+  aidentaylor : y$F7GoM$Umzq
+  sebastiangonzalez : @P^a0TbpBoXP
+
+>>> DATABASE ACCESS <<<
+
+Production PostgreSQL:
+  Host: 10.0.1.50:5432
+  Admin: postgres / 8mmNkl2z@twye2yJ
+  App User: app_prod / u4$io@fDIxKhZn
+  
+Staging PostgreSQL:
+  Host: 10.0.2.50:5432
+  Admin: postgres / hOvo1Q%a!v2F@*
+
+>>> MONITORING <<<
+
+Grafana: http://monitoring.internal:3000
+  admin / 6ZCEHMmi#RPU
+  
+Prometheus: http://monitoring.internal:9090
+  (no auth - firewall restricted)
+  
+Alert Email: devops@atlassystems.com
+PagerDuty Key: 2b363f53b4a123108fd9e095fe0b6ada
