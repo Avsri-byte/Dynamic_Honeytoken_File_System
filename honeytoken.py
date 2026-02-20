@@ -9,6 +9,7 @@ import datetime
 import requests
 import psutil
 import getpass
+from dotenv import load_dotenv
 from flask import Flask, jsonify, send_file
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
@@ -21,7 +22,7 @@ from flask_cors import CORS
 # ══════════════════════════════════════════════════
 #   ⚙️  CONFIGURATION — CHANGE THESE!
 # ══════════════════════════════════════════════════
-
+load_dotenv()  # Load from .env if available
 WATCH_FOLDER = "./fake_files"        # Folder to monitor
 LOG_FILE     = "./honeytoken_log.json"  # Where to save logs
 CHECK_EVERY  = 2                     # Polling interval (seconds)
@@ -29,18 +30,18 @@ COOLDOWN     = 30                    # Seconds between same alerts
 
 # ── Email (Gmail) ──────────────────────────────
 EMAIL_ENABLED      = True            # Set True to enable
-EMAIL_SENDER       = "project.firedetection.demo@gmail.com"
-EMAIL_PASSWORD     = "zqzv gvcf kiky kjwy"
-EMAIL_RECEIVER     = "avsrig7@gmail.com"
+EMAIL_SENDER       = os.getenv("EMAIL_SENDER")
+EMAIL_PASSWORD     = os.getenv("EMAIL_PASSWORD")
+EMAIL_RECEIVER     = os.getenv("EMAIL_RECEIVER")
 
 # ── Discord ────────────────────────────────────
 DISCORD_ENABLED    = True            # Set True to enable
-DISCORD_WEBHOOK    = "https://discord.com/api/webhooks/1473318263336472812/HupoBTJQuUGu678Qh7jmOWnllnFBA4BUYvmxb5EQbyzxKVKZbDUjwdU_SNe6vYW8oOfy"
+DISCORD_WEBHOOK    = os.getenv("DISCORD_WEBHOOK")
 
 # ── Telegram ───────────────────────────────────
 TELEGRAM_ENABLED   = True            # Set True to enable
-TELEGRAM_BOT_TOKEN = "8515863273:AAEhydcaAHikSstsqknmavdbbrrO340qQo4"
-TELEGRAM_CHAT_ID   = "6727776868"
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
+TELEGRAM_CHAT_ID   = os.getenv("TELEGRAM_CHAT_ID")
 
 # ══════════════════════════════════════════════════
 #   🎨  TERMINAL COLORS
