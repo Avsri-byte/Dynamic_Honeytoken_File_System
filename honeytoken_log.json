@@ -269,9 +269,144 @@
         "hostname": "Abhishree"
       },
       "system": "Windows"
+    },
+    {
+      "id": "EVT-1771852518678",
+      "timestamp": "2026-02-23T18:45:18",
+      "event_type": "OPENED",
+      "filepath": "C:\\Users\\abhis\\OneDrive\\Documents\\honeytoken-project\\fake_files\\network_config.txt",
+      "severity": "MEDIUM",
+      "details": "",
+      "accessor": {
+        "username": "abhis",
+        "process": "unknown",
+        "pid": "unknown",
+        "hostname": "Abhishree"
+      },
+      "system": "Windows"
+    },
+    {
+      "id": "EVT-1772006244700",
+      "timestamp": "2026-02-25T13:27:24",
+      "event_type": "OPENED",
+      "filepath": "C:\\Users\\abhis\\OneDrive\\Documents\\honeytoken-project\\fake_files\\customer_data.txt",
+      "severity": "MEDIUM",
+      "details": "",
+      "accessor": {
+        "username": "abhis",
+        "process": "unknown",
+        "pid": "unknown",
+        "hostname": "Abhishree"
+      },
+      "system": "Windows"
+    },
+    {
+      "id": "EVT-1772007450591",
+      "timestamp": "2026-02-25T13:47:30",
+      "event_type": "DELETED",
+      "filepath": "C:\\Users\\abhis\\OneDrive\\Documents\\honeytoken-project\\fake_files\\api_keyss.json",
+      "severity": "CRITICAL",
+      "details": "",
+      "accessor": {
+        "username": "abhis",
+        "process": "unknown",
+        "pid": "unknown",
+        "hostname": "Abhishree"
+      },
+      "system": "Windows"
+    },
+    {
+      "id": "EVT-1772007485250",
+      "timestamp": "2026-02-25T13:48:05",
+      "event_type": "OPENED",
+      "filepath": "C:\\Users\\abhis\\OneDrive\\Documents\\honeytoken-project\\fake_files\\employee_records_2026.pdf",
+      "severity": "MEDIUM",
+      "details": "",
+      "accessor": {
+        "username": "abhis",
+        "process": "unknown",
+        "pid": "unknown",
+        "hostname": "Abhishree"
+      },
+      "system": "Windows"
+    },
+    {
+      "id": "EVT-1772007528121",
+      "timestamp": "2026-02-25T13:48:48",
+      "event_type": "OPENED",
+      "filepath": "C:\\Users\\abhis\\OneDrive\\Documents\\honeytoken-project\\fake_files\\Q4_Financial_Report.xlsx",
+      "severity": "MEDIUM",
+      "details": "",
+      "accessor": {
+        "username": "abhis",
+        "process": "unknown",
+        "pid": "unknown",
+        "hostname": "Abhishree"
+      },
+      "system": "Windows"
+    },
+    {
+      "id": "EVT-1772011872200",
+      "timestamp": "2026-02-25T15:01:12",
+      "event_type": "OPENED",
+      "filepath": "C:\\Users\\abhis\\OneDrive\\Documents\\honeytoken-project\\fake_files\\passwords.txt",
+      "severity": "MEDIUM",
+      "details": "",
+      "accessor": {
+        "username": "abhis",
+        "process": "unknown",
+        "pid": "unknown",
+        "hostname": "Abhishree"
+      },
+      "system": "Windows"
+    },
+    {
+      "id": "EVT-1772011904935",
+      "timestamp": "2026-02-25T15:01:44",
+      "event_type": "MODIFIED",
+      "filepath": "C:\\Users\\abhis\\OneDrive\\Documents\\honeytoken-project\\fake_files\\passwords.txt",
+      "severity": "HIGH",
+      "details": "",
+      "accessor": {
+        "username": "abhis",
+        "process": "unknown",
+        "pid": "unknown",
+        "hostname": "Abhishree"
+      },
+      "system": "Windows"
+    },
+    {
+      "id": "EVT-1772080898945",
+      "timestamp": "2026-02-26T10:11:38",
+      "event_type": "OPENED",
+      "filepath": "C:\\Users\\abhis\\OneDrive\\Documents\\honeytoken-project\\fake_files\\network_config.txt",
+      "severity": "MEDIUM",
+      "details": "",
+      "accessor": {
+        "username": "abhis",
+        "process": "unknown",
+        "pid": "unknown",
+        "hostname": "Abhishree"
+      },
+      "system": "Windows"
+    },
+    {
+      "id": "EVT-1772083101114",
+      "timestamp": "2026-02-26T10:48:21",
+      "event_type": "OPENED",
+      "filepath": "C:\\Users\\abhis\\OneDrive\\Documents\\honeytoken-project\\fake_files\\employee_records_2026.pdf",
+      "severity": "MEDIUM",
+      "details": "",
+      "accessor": {
+        "username": "abhis",
+        "process": "unknown",
+        "pid": "unknown",
+        "hostname": "Abhishree"
+      },
+      "system": "Windows"
     }
   ],
   "created": "2026-02-18 12:41:10.138951",
-  "total_events": 18,
-  "last_updated": "2026-02-20 08:33:28.794713"
+  "total_events": 27,
+  "last_updated": "2026-02-26 10:48:21.114481"
 }

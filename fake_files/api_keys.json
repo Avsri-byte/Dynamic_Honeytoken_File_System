@@ -1,0 +1,58 @@
+{
+  "_metadata": {
+    "company": "Fusion Analytics",
+    "environment": "production",
+    "last_rotated": "2025-08-20",
+    "rotation_due": "2026-06-28",
+    "owner": "samuel.lee62@corp.net",
+    "classification": "SECRET"
+  },
+  "database": {
+    "primary": {
+      "host": "db-prod.fusion-analytics.internal",
+      "port": 5432,
+      "name": "production_db",
+      "username": "prod_admin",
+      "password": "bPDu$Bacig!Gg7cb",
+      "ssl": true
+    },
+    "replica": {
+      "host": "db-replica.fusion-analytics.internal",
+      "port": 5432,
+      "username": "readonly_user",
+      "password": "1Tb7^oofITuB6S"
+    }
+  },
+  "aws": {
+    "access_key_id": "AKIA976617F01C2D5FE0",
+    "secret_access_key": "f7d8631b99709ce52986d5b7de3d3bddd23e3309",
+    "region": "us-central-1",
+    "s3_bucket": "fusion-analytics-prod-storage",
+    "cloudfront_key": "d66e5d1727721739ab9cd96175ce21b8"
+  },
+  "payment": {
+    "stripe": {
+      "public_key": "pk_live_9beadc3342dee5ccbf765639",
+      "secret_key": "sk_live_4243b1e8ec4721a85d96b575eb56a9be",
+      "webhook_secret": "whsec_b5cd0eb78c99772623b873c491821409"
+    },
+    "paypal": {
+      "client_id": "b7dafc89f2cd7ff236bef89103baf3c2fd4ef553",
+      "client_secret": "5494768e8c8c2f5e5e1e393dda3fce58b6687bf7",
+      "environment": "production"
+    }
+  },
+  "services": {
+    "sendgrid_api_key": "SG.4c19e9a7f97224ccc79124.b04525ea9f85d4b46387daaf5b2693f93ac52f79",
+    "twilio_account_sid": "ACc01a52cda3a99a92054ffa9e93ce1dbb",
+    "twilio_auth_token": "6c1f9bb2b6ad768aeb77f8d623f15908a25bbdf1",
+    "slack_bot_token": "xoxb-42659-17695-73ae1728488a1b554115c6c1",
+    "github_token": "ghp_d4d70101a1b2fb147a1b0c770eecfe2b0480",
+    "google_oauth_secret": "218aa3002bed6722225d10791777f1b717b",
+    "jwt_secret": "41485eb6a905fb3686cb1733f97448d99fd5000b16bc41ba2060cc949f703a9d"
+  },
+  "monitoring": {
+    "datadog_api_key": "f469078d76eb6b5c1d3a997593931eb6",
+    "sentry_dsn": "https://c4be526bcd8f3027cff2130c6d612d1a@o104582.ingest.sentry.io/6869451"
+  }
+}

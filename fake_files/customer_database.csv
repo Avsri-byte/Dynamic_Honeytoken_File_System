@@ -1,151 +1,151 @@
 customer_id,full_name,email,phone,address,city,state,zip,date_joined,subscription_plan,credit_card,card_expiry,billing_status,total_spent,last_purchase,notes
-CUST-10001,Joseph Perez,isabella_johnson60@company.com,+1 (914) 425-6586,2058 Summit Drive,Nashville,CA,10932,2023-10-25,Business,4655-3518-5623-1686,10/25,Active,$3885.13,2026-01-23,Referred by partner
-CUST-10002,Emma Johnson,oliver_sanchez@corp.net,+1 (878) 451-4583,7210 Washington Street,Seattle,FL,69275,2025-10-31,Basic,4088-5229-5951-6982,08/29,Active,$3639.18,2025-08-28,VIP customer
-CUST-10003,Evelyn Walker,jack_hernandez@business.org,+1 (618) 472-8471,2793 Valley Road,Jacksonville,CA,73390,2024-12-25,Enterprise,4479-4035-8909-9768,07/28,Active,$849.85,2025-04-12,
-CUST-10004,Aiden Taylor,harpergonzalez@tech.com,+1 (204) 612-6507,6858 Oak Street,Seattle,IL,85711,2025-01-27,Business,4861-3495-6109-5457,08/26,Suspended,$4471.58,2025-05-22,
-CUST-10005,Samuel Hill,penelope.harris65@company.com,+1 (760) 465-5978,6864 Forest Way,Atlanta,OR,78070,2025-08-16,Basic,4342-5806-4722-5108,09/29,Cancelled,$2733.30,2025-08-10,Referred by partner
-CUST-10006,Ella Williams,oliver_jones@group.net,+1 (458) 716-6240,8908 Pine Road,Seattle,TX,37449,2023-11-15,Enterprise,4134-9865-9291-7436,11/24,Suspended,$4734.82,2025-05-09,
-CUST-10007,Mia Lee,benjamin_davis@business.org,+1 (427) 494-3252,7348 Oak Street,San Jose,OR,86924,2025-01-03,Basic,4475-2529-7897-9047,11/29,Suspended,$1837.08,2025-04-15,VIP customer
-CUST-10008,Jackson Davis,ethanwhite@gmail.com,+1 (449) 545-4227,2057 Park Avenue,Chicago,CA,67784,2025-02-13,Starter,4887-9805-3381-9647,10/25,Active,$2293.51,2025-03-18,Auto-renewal on
-CUST-10009,Elizabeth Smith,miascott@company.com,+1 (411) 238-5250,2775 Summit Drive,Atlanta,MA,89416,2024-08-14,Premium,4041-1406-4402-3447,08/24,Cancelled,$438.92,2025-07-02,VIP customer
-CUST-10010,Mila Sanchez,mia_ramirez@business.org,+1 (485) 535-5840,9052 Harbor Lane,Austin,CO,14199,2026-02-03,Enterprise,4873-8051-8925-3939,06/28,Active,$1760.73,2025-07-03,Auto-renewal on
-CUST-10011,Scarlett Miller,matthewscott46@business.org,+1 (696) 293-3543,220 Forest Way,San Jose,IL,96009,2025-05-01,Basic,4787-3340-3062-2648,05/26,Overdue,$837.22,2025-06-07,
-CUST-10012,Sebastian White,james.walker47@gmail.com,+1 (893) 817-2993,7889 Park Avenue,Austin,FL,38051,2025-03-15,Basic,4102-7052-7406-3167,08/29,Active,$1919.80,2025-05-07,Referred by partner
-CUST-10013,Elizabeth Garcia,ethan.walker89@yahoo.com,+1 (419) 518-1173,3805 Bridge Street,Phoenix,PA,61212,2025-05-31,Enterprise,4640-8819-7035-6443,09/25,Active,$137.01,2025-03-07,Requested callback
-CUST-10014,Amelia Wright,jamesperez@gmail.com,+1 (408) 621-9710,9713 Valley Road,Chicago,TX,77067,2023-04-28,Premium,4107-4598-3884-4922,07/26,Overdue,$3721.57,2025-09-25,
-CUST-10015,Samuel Hill,ethan_robinson17@enterprise.io,+1 (881) 371-1403,8623 Cedar Lane,San Antonio,TN,24283,2024-11-29,Enterprise,4756-8357-2301-2350,05/28,Active,$2777.80,2025-03-06,
-CUST-10016,Alexander Robinson,milalee@business.org,+1 (351) 816-9497,7540 Maple Avenue,Nashville,FL,33039,2023-04-01,Business,4599-8589-7133-3832,04/27,Active,$2011.81,2025-08-22,
-CUST-10017,Mason King,samuel_wilson60@enterprise.io,+1 (939) 687-5673,1452 Lake Drive,Miami,NY,42903,2024-12-14,Enterprise,4809-5350-5022-1340,07/26,Suspended,$1176.48,2025-06-20,Auto-renewal on
-CUST-10018,William Rodriguez,henry.jackson@company.com,+1 (942) 297-6521,1246 Pine Road,Jacksonville,WA,25883,2023-02-25,Premium,4084-3844-6566-7403,10/24,Active,$1540.80,2025-08-09,
-CUST-10019,Harper Garcia,avery.lee@outlook.com,+1 (418) 525-7950,8463 Park Avenue,Jacksonville,FL,58754,2023-08-10,Enterprise,4072-5309-9742-9743,04/26,Suspended,$1868.39,2025-12-13,
-CUST-10020,Sophia Martin,samuel_sanchez@corp.net,+1 (657) 569-3857,1634 Lake Drive,Austin,TX,71921,2025-08-26,Premium,4805-5695-5665-6904,10/25,Overdue,$64.09,2025-09-13,Auto-renewal on
-CUST-10021,Abigail Allen,matthew_martinez70@outlook.com,+1 (817) 737-5477,5463 Lake Drive,Houston,FL,44230,2024-02-29,Business,4612-8809-7156-5833,02/25,Active,$526.73,2025-08-13,
-CUST-10022,Samuel Smith,james.wilson63@corp.net,+1 (831) 961-3953,156 Bridge Street,San Jose,GA,47327,2023-11-26,Basic,4906-6658-1595-1681,08/24,Active,$1816.90,2025-11-20,VIP customer
-CUST-10023,Oliver Clark,sebastian_gonzalez@yahoo.com,+1 (204) 380-7170,7719 Forest Way,San Diego,TN,66109,2026-01-03,Basic,4484-7713-2311-1603,04/28,Overdue,$4273.33,2025-09-20,Auto-renewal on
-CUST-10024,Scarlett Gonzalez,harper_walker7@gmail.com,+1 (215) 581-2212,9401 Harbor Lane,Los Angeles,IL,72659,2024-10-07,Starter,4608-3419-2434-5499,03/26,Suspended,$953.35,2025-03-11,Referred by partner
-CUST-10025,Scarlett Thomas,penelope_williams@solutions.co,+1 (492) 509-7194,9349 Harbor Lane,Denver,TX,58269,2024-07-22,Pro,4578-6356-8900-1976,07/27,Cancelled,$3953.54,2025-11-13,Auto-renewal on
-CUST-10026,Oliver Sanchez,michael_king@tech.com,+1 (413) 436-6201,6414 Oak Street,New York,WA,53046,2025-04-14,Business,4037-8850-1645-5654,08/26,Suspended,$1997.67,2026-02-10,Referred by partner
-CUST-10027,Camila Garcia,ethanramirez@yahoo.com,+1 (616) 239-5425,7161 Pine Road,Phoenix,AZ,76174,2025-06-21,Starter,4183-2851-9969-4725,10/27,Active,$384.79,2025-11-21,Referred by partner
-CUST-10028,William Nguyen,josephthomas21@enterprise.io,+1 (580) 331-6543,9288 Forest Way,Philadelphia,FL,95987,2023-11-30,Basic,4698-2430-4710-4584,10/28,Active,$2824.30,2025-07-27,Auto-renewal on
-CUST-10029,Scarlett White,scarlettthomas@corp.net,+1 (641) 812-7015,9678 Cedar Lane,Philadelphia,AZ,19879,2023-11-05,Pro,4253-9537-4707-7113,10/29,Active,$1500.72,2025-10-17,Auto-renewal on
-CUST-10030,Mia Garcia,henryrobinson@yahoo.com,+1 (425) 754-1330,4093 Cedar Lane,Seattle,MA,81045,2024-11-18,Basic,4002-8097-6572-2230,12/27,Active,$3525.90,2025-09-05,
-CUST-10031,Daniel Garcia,mia.martinez58@solutions.co,+1 (905) 848-7969,5297 River Lane,Houston,TX,39534,2023-06-06,Starter,4444-9886-9792-5423,08/26,Active,$3222.03,2025-06-10,
-CUST-10032,Harper Scott,amelia_thompson48@corp.net,+1 (377) 670-8216,9069 River Lane,Chicago,TX,11286,2025-09-08,Business,4668-4687-5085-7965,08/24,Cancelled,$1695.30,2025-07-12,VIP customer
-CUST-10033,Ethan Lee,scarlett.walker@corp.net,+1 (273) 948-8317,8539 Park Avenue,New York,TX,37754,2023-06-15,Premium,4318-2849-6790-2227,05/27,Active,$2118.26,2025-08-22,Referred by partner
-CUST-10034,Matthew Flores,penelope.martin@enterprise.io,+1 (304) 328-3201,3640 Summit Drive,New York,MA,45368,2024-12-17,Basic,4728-3740-7644-1954,03/27,Active,$3634.79,2025-10-18,Requested callback
-CUST-10035,Jack Thompson,jackson_anderson58@yahoo.com,+1 (829) 699-3504,8023 Hill Road,Nashville,PA,85852,2023-08-29,Premium,4624-7527-2697-8623,04/25,Overdue,$1187.48,2025-11-24,VIP customer
-CUST-10036,Elizabeth Hernandez,ethanthomas@enterprise.io,+1 (804) 922-6030,292 Maple Avenue,Chicago,OR,88929,2025-10-07,Enterprise,4077-4745-5352-8853,03/28,Active,$1855.65,2026-01-28,
-CUST-10037,Alexander Lopez,james_walker1@outlook.com,+1 (311) 499-2313,6326 Oak Street,San Jose,TN,68404,2025-02-20,Basic,4957-5044-4000-3752,05/24,Suspended,$2709.73,2025-06-20,
-CUST-10038,Jackson Walker,benjamin_taylor@tech.com,+1 (413) 654-2316,1175 Forest Way,Nashville,TN,85104,2023-07-14,Premium,4620-5406-3026-7427,03/26,Overdue,$2851.08,2025-07-10,VIP customer
-CUST-10039,Penelope Jackson,emilymartin@group.net,+1 (519) 972-3525,6332 Hill Road,San Antonio,MA,75319,2024-12-16,Enterprise,4748-6945-1412-6099,06/29,Active,$2294.28,2025-06-20,Requested callback
-CUST-10040,James Rodriguez,sebastian_lee32@yahoo.com,+1 (764) 372-5669,6931 Hill Road,Phoenix,GA,26340,2025-01-10,Enterprise,4681-1371-9712-5804,03/27,Overdue,$3571.08,2026-01-26,
-CUST-10041,Samuel Young,benjamin.ramirez33@yahoo.com,+1 (808) 539-4521,8580 Summit Drive,New York,TX,25814,2024-08-25,Basic,4287-9784-5281-1743,12/26,Active,$1004.99,2025-05-30,Requested callback
-CUST-10042,Ella Miller,abigail.lewis@business.org,+1 (650) 845-1503,5889 Forest Way,Portland,FL,69746,2025-01-17,Basic,4078-8956-3614-5855,10/24,Active,$3832.93,2025-06-30,Requested callback
-CUST-10043,Samuel Hill,james.nguyen31@outlook.com,+1 (656) 880-2230,6287 Harbor Lane,Los Angeles,GA,16649,2026-02-10,Starter,4626-4089-8934-3104,07/29,Overdue,$2401.39,2025-10-09,Requested callback
-CUST-10044,Ava Walker,owen.wilson@company.com,+1 (994) 702-7915,4839 Harbor Lane,Seattle,PA,43627,2023-04-05,Business,4277-5004-2855-1916,06/25,Active,$1665.07,2025-11-08,Auto-renewal on
-CUST-10045,Ava Harris,evelynhill82@tech.com,+1 (756) 420-8073,9893 Cedar Lane,San Diego,MA,97846,2023-09-02,Pro,4855-8953-7620-3205,02/24,Active,$605.75,2025-04-24,Referred by partner
-CUST-10046,Jack Robinson,aria.moore@group.net,+1 (977) 949-9927,8255 Elm Boulevard,Nashville,NY,34376,2025-05-18,Basic,4693-7611-4505-7128,06/27,Overdue,$740.62,2025-06-18,
-CUST-10047,Mason Ramirez,matthewnguyen@solutions.co,+1 (956) 283-5925,4852 Forest Way,Denver,CO,26248,2024-05-06,Pro,4515-7090-9675-2377,09/29,Suspended,$2640.65,2025-05-26,Auto-renewal on
-CUST-10048,Mason Davis,olivertaylor65@group.net,+1 (345) 388-3870,2556 Cedar Lane,Los Angeles,TN,11233,2024-01-24,Pro,4798-8485-9632-1621,11/29,Active,$862.50,2026-02-07,Referred by partner
-CUST-10049,Avery Miller,camila_clark@corp.net,+1 (653) 447-2201,4124 Hill Road,San Jose,TN,42124,2024-03-23,Enterprise,4882-6012-7392-6474,05/29,Active,$2948.05,2025-08-07,
-CUST-10050,James Allen,elizabethallen@group.net,+1 (304) 223-3625,7437 Valley Road,Nashville,CO,37141,2024-07-01,Pro,4477-6777-2510-3861,12/28,Active,$1249.19,2025-04-12,VIP customer
-CUST-10051,Elizabeth Torres,lunalee@business.org,+1 (915) 288-2329,488 Hill Road,Atlanta,GA,57301,2023-12-18,Business,4237-2931-6389-9277,12/29,Overdue,$1146.14,2026-01-24,
-CUST-10052,Ava Moore,james_white@business.org,+1 (448) 529-4702,3833 Park Avenue,Chicago,CA,31569,2024-08-18,Enterprise,4453-3635-4169-6596,04/24,Cancelled,$2536.36,2025-02-19,
-CUST-10053,Jackson Williams,emma.miller@outlook.com,+1 (632) 618-8852,4435 Washington Street,Nashville,TN,12616,2025-04-17,Basic,4188-6588-3718-4258,09/28,Active,$3606.02,2025-05-12,
-CUST-10054,David Flores,abigailhernandez61@company.com,+1 (882) 405-1611,3827 Harbor Lane,San Jose,WA,74015,2023-06-26,Premium,4815-2507-4685-9251,03/25,Cancelled,$3909.94,2025-09-28,Requested callback
-CUST-10055,Emily Allen,emma.smith@tech.com,+1 (906) 894-9547,2551 Summit Drive,Seattle,NY,11356,2024-09-02,Enterprise,4770-8772-2705-7144,10/27,Active,$1261.99,2025-06-20,VIP customer
-CUST-10056,James Moore,sofia_flores1@corp.net,+1 (875) 348-9944,1955 River Lane,Dallas,TX,54566,2024-05-24,Pro,4648-1533-3051-4346,01/29,Active,$4664.05,2025-11-01,Referred by partner
-CUST-10057,Sofia Williams,luna.brown@corp.net,+1 (370) 688-5646,8460 Pine Road,Jacksonville,FL,15071,2025-07-13,Business,4679-3586-7697-6460,08/29,Suspended,$3246.87,2025-05-17,
-CUST-10058,James Jones,abigailhill79@group.net,+1 (892) 340-2517,5988 Bridge Street,Los Angeles,CO,91156,2023-08-12,Enterprise,4993-5188-1140-6610,07/29,Active,$2040.81,2025-11-20,
-CUST-10059,Elizabeth Lee,averygarcia@company.com,+1 (732) 653-9119,1877 Oak Street,Boston,NY,43586,2023-11-14,Pro,4583-1352-8108-3576,09/28,Suspended,$3952.57,2025-08-16,Requested callback
-CUST-10060,Oliver Robinson,michael_hernandez@solutions.co,+1 (576) 203-5337,7238 Valley Road,Los Angeles,TX,80893,2025-07-29,Starter,4943-2756-4134-5138,10/28,Overdue,$2762.25,2025-03-30,Referred by partner
-CUST-10061,Owen Wright,alexander_davis17@tech.com,+1 (655) 600-1748,8165 Lake Drive,Dallas,WA,40104,2025-03-17,Enterprise,4096-5932-2702-7054,10/25,Active,$2012.08,2025-03-12,Auto-renewal on
-CUST-10062,Camila Wright,benjamin_white73@business.org,+1 (257) 875-8033,7737 Maple Avenue,Boston,NY,87761,2023-06-24,Pro,4975-1772-1490-4349,12/25,Active,$3600.99,2025-05-27,Referred by partner
-CUST-10063,Scarlett Rodriguez,james.harris65@corp.net,+1 (677) 287-7342,6787 Valley Road,Los Angeles,TN,46618,2025-06-11,Basic,4421-6211-2431-2952,04/28,Active,$2932.75,2025-05-15,VIP customer
-CUST-10064,Amelia Rodriguez,elizabeth.perez39@yahoo.com,+1 (882) 870-5811,4451 Harbor Lane,Portland,FL,81635,2023-07-18,Pro,4823-9667-1289-7039,06/24,Active,$4995.43,2025-02-20,
-CUST-10065,Alexander Williams,avawalker@outlook.com,+1 (365) 577-5050,7343 Harbor Lane,Nashville,OR,65470,2025-02-27,Enterprise,4045-7325-6949-3761,02/26,Cancelled,$2464.32,2026-01-08,Referred by partner
-CUST-10066,Michael White,sophia.miller@gmail.com,+1 (978) 446-7035,7162 Pine Road,Atlanta,IL,53762,2023-11-19,Premium,4398-6057-7039-3489,11/26,Active,$4483.54,2026-01-21,Requested callback
-CUST-10067,Matthew Lee,henry.king@tech.com,+1 (951) 293-3576,2434 Maple Avenue,Boston,TX,78956,2025-07-24,Starter,4223-9894-4316-6154,02/27,Overdue,$4444.43,2025-07-05,
-CUST-10068,Aiden Hernandez,jackking8@outlook.com,+1 (519) 693-3473,1879 Summit Drive,San Jose,GA,33334,2025-03-30,Premium,4918-1581-6435-3047,01/29,Cancelled,$757.66,2025-02-20,Requested callback
-CUST-10069,Michael Williams,daniel.lopez@solutions.co,+1 (928) 689-1186,7977 Forest Way,Houston,TX,86482,2024-06-06,Enterprise,4965-3520-3407-2407,04/27,Active,$3677.84,2025-10-29,VIP customer
-CUST-10070,Jack Anderson,lucas.martin@gmail.com,+1 (243) 752-6322,1738 Oak Street,Portland,NY,72579,2024-11-21,Starter,4398-9093-8647-9472,09/28,Active,$4083.78,2025-10-17,
-CUST-10071,Jack Thompson,ethan.miller@gmail.com,+1 (521) 923-3629,8403 Harbor Lane,Atlanta,TX,20636,2024-10-05,Pro,4779-7672-7441-7117,01/27,Active,$3293.28,2025-04-21,Requested callback
-CUST-10072,Sofia Ramirez,james.nguyen14@tech.com,+1 (829) 461-6237,248 Lake Drive,San Antonio,CA,55025,2024-07-01,Basic,4937-2829-1078-9604,04/24,Overdue,$322.26,2025-06-26,
-CUST-10073,Ethan Martinez,ameliawilson@tech.com,+1 (824) 485-7813,3398 Washington Street,Philadelphia,FL,57369,2024-05-12,Pro,4223-5832-5916-5982,03/24,Overdue,$260.07,2025-03-07,VIP customer
-CUST-10074,Emily Wilson,sofia_anderson76@corp.net,+1 (923) 769-8363,912 Harbor Lane,Dallas,AZ,11960,2024-09-01,Pro,4358-1283-2552-7758,11/24,Suspended,$3424.26,2025-03-18,
-CUST-10075,Penelope Nguyen,luna.young@corp.net,+1 (343) 770-3570,6035 Oak Street,Seattle,NY,51351,2023-03-17,Pro,4940-9129-1187-4810,03/28,Active,$1768.09,2025-09-28,
-CUST-10076,Abigail Young,mason.thompson@group.net,+1 (844) 513-3797,9215 Pine Road,Nashville,TX,15057,2023-10-16,Starter,4300-7538-6901-6246,08/27,Overdue,$3707.85,2025-09-19,
-CUST-10077,Oliver Anderson,sebastian.anderson@business.org,+1 (974) 668-3065,702 Maple Avenue,Miami,PA,82606,2024-12-25,Business,4604-1409-5786-6972,01/28,Suspended,$3909.55,2025-07-30,Referred by partner
-CUST-10078,Emily Wilson,scarlett.garcia43@corp.net,+1 (788) 971-1469,7523 Washington Street,Miami,FL,53989,2024-11-20,Enterprise,4074-1777-2370-5833,11/28,Active,$2682.44,2025-03-10,Auto-renewal on
-CUST-10079,Aria Johnson,camila.sanchez64@company.com,+1 (798) 269-6881,2003 Forest Way,Dallas,GA,29024,2025-06-01,Enterprise,4348-6401-3170-4616,08/27,Active,$2517.09,2025-06-03,
-CUST-10080,Michael Hernandez,james.miller@gmail.com,+1 (931) 468-9723,463 Park Avenue,Atlanta,MA,86955,2023-06-19,Premium,4608-3505-8085-6580,02/25,Cancelled,$799.83,2026-01-29,
-CUST-10081,Daniel Brown,sophia_lee24@business.org,+1 (997) 800-6453,945 Valley Road,Nashville,AZ,69123,2024-03-15,Business,4522-4919-5521-3849,07/25,Suspended,$4820.24,2025-11-06,
-CUST-10082,Camila Wilson,jackwright@group.net,+1 (326) 468-2081,2677 Washington Street,San Diego,CO,45814,2023-05-08,Basic,4067-3867-9053-1171,12/28,Active,$74.39,2025-11-18,Referred by partner
-CUST-10083,David Anderson,samuel_young@company.com,+1 (783) 630-5600,4543 Elm Boulevard,Philadelphia,OR,94866,2025-07-04,Starter,4378-6415-2464-5243,05/25,Active,$139.04,2025-04-29,Referred by partner
-CUST-10084,Elizabeth White,lucasjohnson@gmail.com,+1 (828) 329-2669,5017 Park Avenue,Atlanta,CA,74976,2024-07-13,Enterprise,4637-5530-9689-8127,12/27,Active,$2852.46,2025-09-22,Referred by partner
-CUST-10085,Avery Young,ameliamoore87@solutions.co,+1 (505) 263-1060,6463 Oak Street,Miami,MA,50814,2023-10-20,Pro,4290-3923-9633-1639,07/29,Cancelled,$2981.10,2026-02-14,Requested callback
-CUST-10086,Camila Jackson,mia_flores@solutions.co,+1 (778) 651-4056,5292 Park Avenue,Boston,GA,47283,2023-07-25,Pro,4262-4663-3280-7125,08/27,Active,$3462.95,2025-03-30,Auto-renewal on
-CUST-10087,Henry Ramirez,emma.rodriguez@enterprise.io,+1 (427) 651-5723,1137 Valley Road,San Diego,CA,69564,2024-12-05,Enterprise,4909-7068-9687-8577,11/27,Cancelled,$1056.54,2025-09-29,
-CUST-10088,James Gonzalez,elizabeth.thompson44@yahoo.com,+1 (649) 471-3804,5542 Maple Avenue,San Antonio,TX,33950,2024-06-02,Basic,4858-4724-7426-1811,11/24,Suspended,$3706.81,2025-06-09,
-CUST-10089,Ethan Jones,amelia_torres@yahoo.com,+1 (578) 877-6558,932 Park Avenue,Dallas,GA,98266,2024-05-29,Business,4972-3259-4193-2192,06/28,Overdue,$1917.93,2025-02-22,Referred by partner
-CUST-10090,Ella Jones,evelyn.lopez5@corp.net,+1 (231) 771-2549,8703 Valley Road,Los Angeles,FL,13250,2025-05-23,Starter,4244-2557-2829-9344,03/24,Cancelled,$4641.30,2026-02-12,
-CUST-10091,Ava Young,aria_young@yahoo.com,+1 (372) 685-8276,5055 Maple Avenue,Seattle,WA,51731,2026-01-02,Enterprise,4277-3868-1913-9648,07/26,Cancelled,$4073.38,2025-12-15,VIP customer
-CUST-10092,Amelia Thompson,joseph.flores@corp.net,+1 (547) 374-9287,3757 Summit Drive,Phoenix,MA,62694,2024-08-10,Basic,4316-6046-2924-1655,01/26,Overdue,$735.42,2025-04-17,Referred by partner
-CUST-10093,Lucas Taylor,ethanwright12@company.com,+1 (555) 627-9071,5453 Lake Drive,Nashville,WA,97287,2024-07-21,Business,4424-5132-9136-8209,02/25,Active,$1120.00,2026-02-10,Referred by partner
-CUST-10094,Oliver Lewis,ameliawright@tech.com,+1 (310) 769-1191,4728 Summit Drive,Phoenix,FL,91275,2023-08-05,Starter,4314-9761-4208-1219,10/29,Overdue,$1954.44,2025-03-07,Referred by partner
-CUST-10095,Matthew Scott,avalee@group.net,+1 (935) 461-9556,7255 Hill Road,Dallas,TX,98049,2023-10-11,Basic,4799-2989-5747-8252,12/24,Active,$4429.96,2025-07-12,Auto-renewal on
-CUST-10096,Matthew Hill,alexanderwilson45@enterprise.io,+1 (305) 924-4010,6941 Bridge Street,Los Angeles,CA,37744,2023-11-14,Business,4375-6206-8358-4982,04/25,Suspended,$892.49,2026-01-03,
-CUST-10097,Luna Miller,james_williams56@group.net,+1 (944) 945-8475,4301 Oak Street,Denver,CO,29003,2024-01-26,Business,4322-8379-2871-6364,04/27,Suspended,$2532.46,2025-05-04,VIP customer
-CUST-10098,Mason Flores,daniel_lewis@group.net,+1 (842) 490-8092,7814 River Lane,Miami,FL,22799,2024-06-08,Pro,4658-3360-9941-3483,06/29,Cancelled,$465.09,2025-06-06,Requested callback
-CUST-10099,Abigail Wilson,avery.ramirez65@business.org,+1 (271) 944-5324,9151 Maple Avenue,Philadelphia,IL,16050,2024-01-26,Pro,4110-4086-7472-2748,02/28,Active,$4638.81,2025-09-07,VIP customer
-CUST-10100,James Thomas,scarlett.martin@enterprise.io,+1 (853) 698-3332,9062 Maple Avenue,Seattle,NY,61156,2025-01-11,Pro,4106-5782-2157-1763,08/28,Suspended,$4813.03,2025-05-05,Referred by partner
-CUST-10101,Amelia Hernandez,daniellee@yahoo.com,+1 (806) 312-9957,4914 Harbor Lane,Houston,CO,39586,2024-09-04,Starter,4894-2472-7532-6553,07/29,Active,$1990.69,2025-08-19,Requested callback
-CUST-10102,Luna Hernandez,emily.robinson44@outlook.com,+1 (234) 318-4553,9460 Lake Drive,Jacksonville,AZ,62724,2024-09-16,Starter,4625-3638-3682-1853,12/28,Active,$4976.32,2025-03-13,
-CUST-10103,Henry Taylor,david.johnson87@corp.net,+1 (564) 427-6478,5693 Valley Road,Phoenix,CO,15261,2024-01-08,Basic,4991-5642-2617-7237,11/24,Cancelled,$3186.49,2025-11-18,
-CUST-10104,David Lee,mia.rodriguez97@group.net,+1 (872) 680-2180,9980 Cedar Lane,Nashville,OR,79427,2024-09-01,Pro,4542-1061-3800-3549,03/26,Overdue,$989.52,2025-06-16,Auto-renewal on
-CUST-10105,Alexander King,elizabeth_taylor60@group.net,+1 (355) 370-2969,7716 Hill Road,Nashville,MA,68771,2024-05-26,Enterprise,4419-4774-5728-9088,07/24,Active,$718.55,2026-01-17,
-CUST-10106,Alexander Thompson,amelia.lee56@group.net,+1 (996) 861-4291,6660 Harbor Lane,Miami,AZ,83085,2025-06-02,Premium,4741-5382-5388-2785,09/27,Active,$4156.92,2025-10-07,
-CUST-10107,Camila Martin,ava.lewis46@company.com,+1 (224) 584-7226,4144 Valley Road,Los Angeles,AZ,54808,2025-05-23,Enterprise,4160-4805-4396-6757,10/26,Overdue,$2215.01,2025-10-27,
-CUST-10108,Sophia Flores,sofia_williams@solutions.co,+1 (365) 648-6979,4444 Park Avenue,Austin,AZ,62024,2023-03-22,Pro,4803-6687-4691-4645,09/26,Overdue,$4759.68,2025-08-15,Auto-renewal on
-CUST-10109,Oliver Hernandez,isabella_sanchez@tech.com,+1 (536) 951-5191,7067 Oak Street,Boston,MA,49795,2024-02-01,Pro,4351-9913-2963-1704,01/28,Cancelled,$1786.46,2025-07-30,Requested callback
-CUST-10110,Joseph Walker,matthewthompson63@tech.com,+1 (706) 960-4319,7861 River Lane,Atlanta,OR,76912,2024-09-04,Basic,4338-5147-5610-4103,01/29,Overdue,$682.54,2025-11-27,
-CUST-10111,Matthew Walker,henry.lee@gmail.com,+1 (959) 785-2253,6836 Oak Street,San Diego,MA,76137,2026-01-19,Starter,4943-4730-4785-9692,07/25,Overdue,$459.32,2025-10-30,VIP customer
-CUST-10112,Sofia Sanchez,luna.lopez76@yahoo.com,+1 (210) 408-3212,7248 Maple Avenue,Dallas,FL,64777,2023-10-07,Starter,4805-4977-9952-5919,10/27,Cancelled,$1904.71,2025-12-14,Auto-renewal on
-CUST-10113,Evelyn Thomas,evelynperez@corp.net,+1 (845) 601-9408,8420 Cedar Lane,Houston,TX,24598,2024-01-30,Pro,4269-4816-5874-5612,04/28,Active,$2808.81,2025-02-24,
-CUST-10114,Lucas Thompson,isabella_johnson25@outlook.com,+1 (707) 959-2506,566 Hill Road,Houston,NY,10565,2025-01-05,Enterprise,4913-3949-4644-8705,04/27,Active,$4457.67,2026-02-15,Auto-renewal on
-CUST-10115,Ella Lewis,mason.anderson@company.com,+1 (883) 799-3262,1351 Pine Road,Austin,WA,11500,2025-03-27,Enterprise,4405-7768-7239-5931,12/27,Active,$4213.86,2025-09-17,Referred by partner
-CUST-10116,Michael Flores,ethanallen@gmail.com,+1 (536) 907-8609,3208 Summit Drive,Denver,CA,64246,2024-07-23,Starter,4213-1726-1900-4946,06/24,Cancelled,$3846.99,2025-09-28,Auto-renewal on
-CUST-10117,Ethan Clark,michael_anderson@tech.com,+1 (325) 725-6448,7981 Washington Street,Los Angeles,OR,42682,2024-12-16,Enterprise,4700-6623-5811-9411,02/29,Overdue,$654.17,2026-02-05,
-CUST-10118,James King,emily.lee50@gmail.com,+1 (251) 517-5569,8254 Forest Way,Atlanta,TN,90806,2023-06-10,Pro,4059-1475-2485-9330,07/24,Suspended,$4970.06,2026-01-14,Requested callback
-CUST-10119,Amelia Jackson,henry_martin82@solutions.co,+1 (825) 757-3030,1260 Maple Avenue,New York,NY,16384,2025-09-09,Pro,4313-1361-2619-6971,10/28,Active,$3948.90,2025-07-10,Referred by partner
-CUST-10120,Scarlett Jackson,william.johnson36@corp.net,+1 (593) 787-8862,299 Harbor Lane,Denver,AZ,90608,2023-08-23,Premium,4729-6499-5636-7045,12/25,Active,$2873.69,2025-03-12,
-CUST-10121,Daniel Hill,james.ramirez52@solutions.co,+1 (679) 420-8309,1608 Maple Avenue,Portland,CA,62199,2024-04-05,Business,4270-3099-5424-9897,02/26,Suspended,$125.80,2025-05-24,Referred by partner
-CUST-10122,Sofia White,lucasbrown@corp.net,+1 (855) 472-4533,7887 Pine Road,San Diego,TX,63089,2024-08-15,Premium,4791-1398-5781-5283,05/25,Overdue,$2188.04,2025-10-08,Requested callback
-CUST-10123,Samuel Thompson,ella.walker67@enterprise.io,+1 (395) 980-6995,9888 Summit Drive,Jacksonville,AZ,35534,2025-11-07,Premium,4286-9189-3979-1167,08/29,Cancelled,$4421.18,2025-06-03,Requested callback
-CUST-10124,Matthew Hernandez,harper_harris@outlook.com,+1 (346) 663-7862,7726 Elm Boulevard,Phoenix,CO,64556,2024-09-11,Enterprise,4303-7350-6498-1647,07/28,Suspended,$2321.17,2025-03-13,Auto-renewal on
-CUST-10125,Samuel Allen,avajohnson@solutions.co,+1 (266) 716-8119,6670 Oak Street,Phoenix,PA,61715,2025-01-04,Pro,4503-7969-6025-5326,09/25,Suspended,$4634.88,2025-11-27,VIP customer
-CUST-10126,Owen Martin,alexander_brown22@solutions.co,+1 (296) 815-2598,3844 Cedar Lane,Chicago,CA,54633,2024-10-24,Basic,4040-3055-7939-1314,11/25,Overdue,$470.35,2026-02-03,Requested callback
-CUST-10127,Penelope Gonzalez,milagarcia10@yahoo.com,+1 (475) 659-8781,8656 Harbor Lane,Jacksonville,TX,34720,2023-09-05,Business,4483-2167-6627-5848,04/29,Active,$1172.07,2025-08-24,
-CUST-10128,Jack Lewis,amelia_miller@group.net,+1 (484) 531-1121,7775 Harbor Lane,New York,CA,39882,2024-11-07,Business,4572-3592-4623-1899,09/29,Suspended,$2797.58,2025-04-09,Auto-renewal on
-CUST-10129,Ella Thompson,michael_thompson@solutions.co,+1 (289) 600-6398,1401 Forest Way,Nashville,TN,39792,2024-04-13,Premium,4828-9615-2916-6862,09/24,Active,$3208.71,2025-09-25,Requested callback
-CUST-10130,Emily Hernandez,alexander.young39@solutions.co,+1 (545) 824-6140,4982 Pine Road,Atlanta,NY,99142,2023-07-10,Pro,4475-5060-5554-5871,07/27,Active,$2653.60,2025-11-01,
-CUST-10131,Isabella Scott,aria_allen97@company.com,+1 (262) 347-8401,7558 Forest Way,Philadelphia,MA,89538,2024-12-03,Premium,4039-9485-8854-9104,10/24,Active,$3450.85,2025-09-20,
-CUST-10132,Luna Lee,lunamartin70@company.com,+1 (358) 745-5757,1607 Harbor Lane,Los Angeles,FL,18241,2023-03-16,Enterprise,4827-7203-5245-5558,07/24,Overdue,$562.59,2025-05-07,
-CUST-10133,Sophia Thompson,jameswhite@outlook.com,+1 (657) 641-6753,3495 Pine Road,Atlanta,OR,82115,2024-09-16,Pro,4272-4792-5349-4018,01/27,Active,$4825.49,2025-10-15,Auto-renewal on
-CUST-10134,Jack Martinez,harper.garcia@enterprise.io,+1 (556) 305-9080,2316 Summit Drive,Atlanta,AZ,28035,2023-03-15,Enterprise,4786-3830-9413-1063,05/29,Active,$4070.61,2025-07-03,VIP customer
-CUST-10135,William Williams,michael.nguyen96@enterprise.io,+1 (387) 983-5041,8031 River Lane,Phoenix,CA,72644,2024-05-16,Starter,4164-3070-2065-5683,04/28,Overdue,$2499.95,2025-06-30,Requested callback
-CUST-10136,Owen Young,ella_jones22@tech.com,+1 (809) 879-6769,7931 Bridge Street,Jacksonville,TX,17093,2025-02-16,Basic,4231-9071-2799-4774,01/27,Overdue,$4893.90,2025-11-03,VIP customer
-CUST-10137,Samuel King,michaelrobinson64@corp.net,+1 (874) 298-4814,7416 Bridge Street,Denver,TX,42468,2024-06-04,Basic,4929-3729-1308-4260,05/29,Active,$3996.06,2025-08-04,Auto-renewal on
-CUST-10138,Michael Taylor,joseph_taylor@company.com,+1 (409) 233-7084,679 Elm Boulevard,Los Angeles,OR,19949,2025-12-19,Starter,4022-5359-2296-6828,03/24,Active,$4863.11,2025-04-16,
-CUST-10139,Benjamin Perez,daniel_harris@yahoo.com,+1 (348) 675-5066,3748 Hill Road,San Diego,MA,82788,2024-08-03,Pro,4209-7240-9485-6609,12/28,Active,$795.18,2025-03-18,VIP customer
-CUST-10140,Joseph Flores,jack_taylor@group.net,+1 (776) 326-1977,9221 Forest Way,Boston,TX,81464,2025-04-22,Premium,4370-9324-9646-3069,11/28,Active,$494.81,2025-11-27,
-CUST-10141,Ava Jackson,james.taylor@solutions.co,+1 (518) 759-9665,1851 Bridge Street,New York,TX,52451,2025-10-13,Basic,4048-5858-6357-2324,11/26,Active,$1250.40,2025-10-26,Requested callback
-CUST-10142,Ella Young,owenflores@yahoo.com,+1 (560) 908-9308,4972 Bridge Street,Portland,OR,72825,2023-12-25,Starter,4239-9458-3490-5263,01/29,Active,$682.75,2025-05-21,Requested callback
-CUST-10143,Joseph Walker,josephrobinson52@tech.com,+1 (963) 284-1995,7623 Summit Drive,San Antonio,CO,34386,2025-04-29,Starter,4005-9557-4559-1176,11/28,Active,$1322.75,2025-05-15,
-CUST-10144,Ethan Allen,emma_harris97@tech.com,+1 (312) 853-2928,773 Summit Drive,Phoenix,IL,57679,2024-02-25,Pro,4372-9825-6127-5660,10/29,Active,$963.81,2025-12-22,Referred by partner
-CUST-10145,Isabella Thomas,sophia_scott76@yahoo.com,+1 (212) 271-5155,564 Washington Street,San Diego,FL,86657,2023-12-06,Basic,4441-4885-2907-9761,04/25,Active,$1626.76,2025-04-10,Requested callback
-CUST-10146,Luna Martinez,emilyrodriguez29@company.com,+1 (707) 238-7871,9754 Pine Road,Chicago,AZ,19853,2024-09-29,Pro,4580-6724-4897-2243,10/28,Suspended,$2650.02,2025-05-15,
-CUST-10147,Ethan Walker,daniel_hill6@business.org,+1 (947) 533-7258,6843 Lake Drive,Atlanta,FL,93132,2024-04-25,Enterprise,4274-4214-4000-1042,02/28,Active,$3098.68,2025-11-12,
-CUST-10148,Ava Smith,lucashill35@corp.net,+1 (481) 354-8528,6290 Maple Avenue,Boston,PA,35296,2024-04-21,Premium,4378-4344-6107-8231,07/28,Suspended,$1138.30,2025-11-01,
-CUST-10149,Sebastian Taylor,penelope.ramirez@solutions.co,+1 (967) 247-9285,7938 Lake Drive,Houston,WA,75965,2023-04-22,Pro,4207-1709-6176-1616,06/27,Active,$4313.46,2025-09-30,
-CUST-10150,Matthew Smith,mia_hernandez@group.net,+1 (737) 903-8535,8040 Elm Boulevard,Atlanta,TN,14545,2024-04-05,Starter,4411-2402-9773-5388,11/24,Cancelled,$1278.73,2025-12-03,Requested callback
+CUST-10001,Oliver Smith,mia.martin@solutions.co,+1 (696) 661-4230,2083 Pine Road,Phoenix,PA,90668,2023-07-02,Business,4669-4542-6822-8929,02/27,Active,$415.81,2025-06-16,
+CUST-10002,Sophia Martinez,masonmoore51@enterprise.io,+1 (382) 546-3815,9444 Park Avenue,Dallas,MA,86552,2026-02-11,Business,4256-1642-3742-3501,12/29,Suspended,$4900.76,2025-08-14,Referred by partner
+CUST-10003,Camila Thomas,evelyn_scott@corp.net,+1 (683) 541-5193,9164 Park Avenue,San Antonio,IL,31561,2026-02-01,Starter,4239-4874-7449-9398,10/28,Suspended,$3056.52,2025-05-27,
+CUST-10004,Ella Wilson,ella.wright61@yahoo.com,+1 (687) 768-8871,5420 Bridge Street,San Diego,TX,95919,2024-09-30,Enterprise,4172-6588-3296-9473,08/26,Suspended,$3773.40,2025-05-11,
+CUST-10005,Michael Martinez,avery.jones17@business.org,+1 (742) 910-7191,8208 Elm Boulevard,Atlanta,MA,10353,2025-11-23,Business,4963-3502-2897-4437,09/29,Active,$1635.80,2026-01-27,Auto-renewal on
+CUST-10006,Lucas Lee,mia_anderson93@enterprise.io,+1 (372) 328-9638,5124 Cedar Lane,Seattle,CA,38980,2026-01-16,Starter,4034-5586-2479-4384,04/28,Active,$3349.02,2025-03-12,Requested callback
+CUST-10007,Michael Gonzalez,michael_smith25@enterprise.io,+1 (598) 606-1200,7933 Valley Road,Houston,OR,20754,2025-06-18,Business,4011-8463-4477-1474,02/29,Overdue,$1468.65,2025-12-04,Referred by partner
+CUST-10008,Mia Jones,ella_smith50@group.net,+1 (816) 294-5987,6109 Elm Boulevard,Boston,CO,92398,2025-02-18,Pro,4733-2506-7242-7809,03/27,Active,$2641.79,2025-12-16,Requested callback
+CUST-10009,Henry Anderson,oliverperez85@corp.net,+1 (686) 981-2494,4471 Summit Drive,San Antonio,TN,59434,2024-05-07,Basic,4216-6633-9313-3800,08/27,Active,$4411.70,2025-10-14,
+CUST-10010,Luna Martin,danieljohnson@company.com,+1 (460) 569-6120,9007 Elm Boulevard,Boston,GA,89109,2024-11-09,Business,4528-8564-6359-4249,04/29,Cancelled,$1090.39,2025-08-31,VIP customer
+CUST-10011,Sebastian Clark,michael_gonzalez@outlook.com,+1 (433) 299-7566,6611 Lake Drive,San Jose,IL,63572,2024-02-24,Basic,4411-2898-7932-8697,11/27,Cancelled,$4157.67,2025-07-12,
+CUST-10012,Ethan Lee,milajackson@group.net,+1 (405) 307-1271,8285 River Lane,San Diego,CO,27695,2025-09-18,Pro,4203-2682-6667-4734,02/28,Active,$1718.93,2025-10-16,Referred by partner
+CUST-10013,Sofia Rodriguez,aiden.moore@gmail.com,+1 (317) 730-4552,4650 Washington Street,Boston,PA,38259,2025-07-30,Starter,4094-7643-9886-2033,03/24,Overdue,$3767.17,2025-12-15,
+CUST-10014,Scarlett Williams,david.brown3@solutions.co,+1 (463) 427-6755,4758 Summit Drive,Seattle,TX,86185,2023-05-10,Starter,4230-5953-6836-9000,09/28,Active,$353.91,2025-07-28,
+CUST-10015,Alexander Lopez,sebastianlewis89@business.org,+1 (982) 755-2198,8810 Summit Drive,Seattle,MA,65656,2023-11-16,Business,4718-6367-4807-4779,12/24,Cancelled,$1642.76,2025-12-29,
+CUST-10016,Henry Gonzalez,lucasscott@yahoo.com,+1 (305) 226-7334,1644 River Lane,Chicago,WA,76031,2025-03-14,Enterprise,4814-3228-5253-3305,03/29,Active,$2465.34,2025-06-30,
+CUST-10017,David Taylor,lucasjackson@yahoo.com,+1 (423) 982-9407,3696 Valley Road,Seattle,TX,18171,2024-10-30,Starter,4324-6296-1418-7957,04/27,Active,$1534.78,2025-04-03,
+CUST-10018,Aria Jackson,matthew.flores@yahoo.com,+1 (757) 596-3018,3608 Valley Road,San Jose,PA,66862,2024-10-21,Enterprise,4693-6721-3105-2114,10/29,Overdue,$4923.35,2025-04-04,VIP customer
+CUST-10019,Sebastian Wright,james.thomas@company.com,+1 (608) 460-7929,9354 Park Avenue,New York,CO,47482,2024-03-11,Premium,4573-6013-7072-2384,04/26,Active,$1430.19,2025-12-18,Auto-renewal on
+CUST-10020,Benjamin Davis,jackmiller@business.org,+1 (202) 939-9159,7813 Cedar Lane,Atlanta,TN,55616,2024-08-19,Pro,4411-2941-2837-8269,04/28,Suspended,$3160.44,2025-11-01,
+CUST-10021,Ella Nguyen,evelynlopez49@gmail.com,+1 (418) 311-2880,4388 Lake Drive,Portland,PA,42192,2025-08-25,Business,4866-2608-3211-6333,02/29,Active,$3502.22,2025-12-16,VIP customer
+CUST-10022,Ella Torres,lunamiller28@enterprise.io,+1 (357) 986-9090,7241 Valley Road,Los Angeles,FL,11756,2024-10-06,Premium,4043-6437-7542-3967,08/24,Suspended,$4276.29,2025-09-15,Requested callback
+CUST-10023,Mason Harris,henry_flores@company.com,+1 (486) 579-6262,3944 Harbor Lane,Jacksonville,MA,24491,2026-02-05,Starter,4700-5853-4538-2744,10/24,Active,$3911.24,2025-03-27,
+CUST-10024,Joseph Jackson,samuelwilliams@tech.com,+1 (257) 446-6504,1801 Summit Drive,Los Angeles,TN,86841,2024-01-17,Business,4489-9876-9105-5584,12/24,Overdue,$3760.31,2026-02-05,
+CUST-10025,Sofia Miller,luna.miller@yahoo.com,+1 (535) 921-5419,2476 Oak Street,Los Angeles,IL,79661,2025-10-23,Basic,4718-1543-8346-3247,04/25,Active,$602.55,2025-05-28,Auto-renewal on
+CUST-10026,Isabella Jackson,mia_ramirez14@tech.com,+1 (271) 708-1441,2801 Hill Road,Phoenix,IL,85621,2023-12-12,Enterprise,4472-7066-7692-9651,05/26,Cancelled,$2124.96,2026-01-30,
+CUST-10027,Jack Taylor,samuel.nguyen35@gmail.com,+1 (400) 959-2804,6100 Harbor Lane,Seattle,GA,27533,2024-01-11,Pro,4614-9047-1474-9358,08/27,Overdue,$3820.39,2025-12-29,
+CUST-10028,Benjamin Gonzalez,amelia_allen@yahoo.com,+1 (654) 955-7361,9212 Forest Way,San Antonio,CA,88455,2025-08-28,Enterprise,4841-9502-1640-7733,07/25,Overdue,$3344.99,2025-05-02,VIP customer
+CUST-10029,William Perez,ella.white95@solutions.co,+1 (265) 315-5202,5746 Valley Road,Miami,IL,16562,2025-06-24,Premium,4493-6797-1832-3239,04/26,Cancelled,$2148.83,2026-01-03,VIP customer
+CUST-10030,Ella Davis,masonhernandez13@business.org,+1 (636) 520-6259,2425 Oak Street,Boston,IL,90164,2025-05-27,Enterprise,4615-8998-6961-2935,12/24,Suspended,$63.65,2026-01-16,
+CUST-10031,Luna Johnson,daniel.rodriguez73@business.org,+1 (729) 339-7204,3879 Summit Drive,San Antonio,PA,53574,2023-06-29,Business,4144-7698-9712-1092,02/29,Overdue,$2894.05,2025-07-28,Auto-renewal on
+CUST-10032,Emily Young,oliver.hernandez@gmail.com,+1 (853) 424-1646,8446 Harbor Lane,Phoenix,CO,51621,2023-03-31,Pro,4521-1437-1132-4465,09/24,Active,$3323.39,2025-03-08,
+CUST-10033,Mila Martin,matthewgonzalez@outlook.com,+1 (353) 958-4752,4788 Cedar Lane,Houston,IL,33549,2023-05-23,Pro,4487-1311-8117-5011,02/25,Active,$829.16,2025-10-06,Requested callback
+CUST-10034,Sophia Thomas,scarlett.martin@business.org,+1 (318) 440-7557,8298 Oak Street,Austin,FL,22634,2025-11-27,Business,4266-6205-5650-7191,11/27,Active,$4003.34,2025-10-13,
+CUST-10035,Camila Garcia,camilaharris42@tech.com,+1 (966) 769-6958,9151 Maple Avenue,Austin,WA,93012,2026-01-03,Pro,4624-8758-9492-3954,08/24,Active,$2380.47,2025-05-23,VIP customer
+CUST-10036,Ethan Smith,williamanderson@group.net,+1 (323) 825-8062,7936 Elm Boulevard,Los Angeles,MA,71486,2024-05-10,Enterprise,4105-3497-4547-5698,02/25,Overdue,$2570.11,2025-09-21,Auto-renewal on
+CUST-10037,Ella Jackson,samuel.moore@company.com,+1 (309) 611-1835,244 River Lane,Houston,PA,87928,2025-03-01,Pro,4069-1830-5561-8211,01/26,Cancelled,$2703.12,2025-06-01,Requested callback
+CUST-10038,Isabella Jones,emily.sanchez@corp.net,+1 (507) 288-8930,7707 River Lane,Nashville,CO,19529,2025-08-10,Basic,4320-9601-7395-7738,02/24,Active,$3378.61,2025-06-22,Requested callback
+CUST-10039,Evelyn Wilson,owen_hill@tech.com,+1 (766) 871-9857,7000 Maple Avenue,Jacksonville,AZ,16872,2023-11-19,Basic,4387-5839-2160-7713,02/25,Active,$3051.25,2026-01-07,
+CUST-10040,Ava Smith,williamlopez98@yahoo.com,+1 (962) 705-2913,4261 Lake Drive,Miami,CA,40142,2025-07-30,Premium,4953-4985-8760-8390,12/25,Cancelled,$4251.99,2025-05-01,Auto-renewal on
+CUST-10041,Matthew Davis,ethan.perez@tech.com,+1 (724) 445-6748,9181 Washington Street,Austin,TX,44646,2023-11-06,Business,4486-1889-9219-4367,05/28,Active,$2799.72,2025-09-02,Referred by partner
+CUST-10042,Aria Williams,mason.gonzalez@gmail.com,+1 (550) 298-2829,582 Summit Drive,Miami,OR,24225,2025-01-29,Pro,4963-2448-1933-3630,02/29,Active,$2517.71,2025-10-21,
+CUST-10043,Camila Torres,camila_king31@business.org,+1 (284) 341-3075,47 Pine Road,San Diego,TN,90015,2024-10-23,Enterprise,4804-4948-1959-1777,07/24,Active,$375.50,2025-12-14,
+CUST-10044,Emma Perez,peneloperodriguez@yahoo.com,+1 (565) 739-8232,2539 Oak Street,Miami,MA,83914,2024-08-05,Premium,4081-1028-7282-6701,07/29,Active,$2809.31,2025-09-27,
+CUST-10045,Daniel Perez,alexander_white73@business.org,+1 (838) 915-7377,327 Bridge Street,Boston,IL,25789,2025-09-26,Pro,4855-7677-8927-7914,11/26,Overdue,$2686.73,2025-11-12,
+CUST-10046,Joseph Anderson,jacksonmoore@corp.net,+1 (722) 774-4954,401 Bridge Street,Austin,TN,83748,2026-02-22,Business,4188-7226-9990-5342,10/26,Suspended,$3185.51,2025-06-19,
+CUST-10047,William Harris,matthew.thomas66@company.com,+1 (370) 536-7099,1271 Harbor Lane,Houston,MA,35632,2024-01-11,Premium,4751-2233-4806-8908,02/27,Cancelled,$4719.42,2026-01-24,
+CUST-10048,Luna Wilson,scarlett.white@yahoo.com,+1 (338) 599-8727,1270 Cedar Lane,Chicago,CO,56152,2024-12-29,Business,4226-4100-8210-7386,09/27,Active,$2786.53,2025-09-02,Referred by partner
+CUST-10049,Joseph Lewis,lunatorres62@business.org,+1 (314) 611-1466,1631 Hill Road,Denver,OR,34361,2025-08-18,Pro,4409-9295-1313-5470,08/29,Overdue,$2621.38,2025-11-22,
+CUST-10050,Ava Garcia,matthewhernandez@business.org,+1 (762) 690-8834,7148 Forest Way,San Jose,FL,18609,2024-02-06,Pro,4085-1636-4008-2891,09/24,Active,$1012.67,2025-06-23,VIP customer
+CUST-10051,Alexander Walker,david_lewis72@tech.com,+1 (992) 786-3918,8847 Bridge Street,Jacksonville,TN,28263,2024-03-17,Enterprise,4677-1135-9741-8187,07/25,Suspended,$3883.22,2025-12-01,Requested callback
+CUST-10052,Jack Clark,henry.johnson91@solutions.co,+1 (737) 655-5845,2683 Cedar Lane,Austin,CO,29786,2023-10-29,Starter,4554-8154-1045-7993,01/27,Active,$458.30,2025-08-08,
+CUST-10053,Sebastian Hill,james_rodriguez88@outlook.com,+1 (235) 744-1116,6030 Elm Boulevard,Miami,CA,81645,2024-04-04,Enterprise,4616-2716-9663-2731,05/29,Active,$2466.39,2025-12-19,
+CUST-10054,Ella Miller,joseph_davis@yahoo.com,+1 (553) 672-7324,109 Oak Street,Austin,NY,12199,2025-10-16,Premium,4396-7871-5829-5064,02/26,Active,$821.09,2026-01-16,
+CUST-10055,Evelyn Lee,sebastianmoore@tech.com,+1 (445) 448-6150,5645 Oak Street,Dallas,CA,21259,2025-12-01,Enterprise,4779-7898-2451-7838,03/25,Suspended,$687.28,2026-01-21,Auto-renewal on
+CUST-10056,Emily Wilson,henry_garcia@gmail.com,+1 (597) 802-4955,4565 River Lane,Nashville,CO,94912,2024-10-11,Premium,4801-6735-6572-1007,05/27,Active,$3747.97,2025-08-15,
+CUST-10057,Amelia Wilson,daniel.flores@corp.net,+1 (725) 544-2501,8925 Oak Street,Boston,CO,35283,2023-07-07,Starter,4352-3132-2847-1150,04/25,Suspended,$107.85,2025-07-11,
+CUST-10058,Joseph Martin,mia.wright@company.com,+1 (596) 347-8399,6306 River Lane,Dallas,MA,29025,2024-08-22,Starter,4477-5582-3528-9805,05/27,Active,$2445.48,2025-05-09,Auto-renewal on
+CUST-10059,Elizabeth Anderson,avajohnson@tech.com,+1 (737) 991-8450,8377 Harbor Lane,Los Angeles,IL,98582,2026-02-07,Enterprise,4627-7565-6408-5170,04/28,Active,$3297.62,2025-03-04,
+CUST-10060,Sophia Smith,michael_rodriguez@group.net,+1 (577) 485-3028,1594 Pine Road,Boston,TX,38777,2024-04-21,Pro,4254-4555-2884-2834,08/24,Cancelled,$2936.18,2025-08-28,Requested callback
+CUST-10061,Oliver Harris,alexanderthomas65@enterprise.io,+1 (386) 403-4065,3079 Oak Street,Houston,TN,95625,2023-10-01,Pro,4872-7886-1237-8874,05/24,Overdue,$2974.22,2025-08-19,Auto-renewal on
+CUST-10062,Penelope White,emmagonzalez@group.net,+1 (278) 471-3140,4124 Cedar Lane,San Jose,IL,82333,2024-05-19,Starter,4049-5145-7210-2223,05/29,Suspended,$1003.49,2025-11-10,VIP customer
+CUST-10063,Emily Davis,ethan_taylor33@yahoo.com,+1 (747) 884-5436,5598 Forest Way,San Antonio,AZ,17587,2023-08-31,Pro,4356-1178-1087-3124,10/27,Suspended,$3852.94,2025-10-05,VIP customer
+CUST-10064,Camila Davis,ellabrown96@group.net,+1 (714) 529-3053,9589 Bridge Street,Houston,NY,79300,2023-06-07,Enterprise,4490-7843-7262-8289,02/28,Active,$4795.80,2025-05-17,Referred by partner
+CUST-10065,Michael Nguyen,benjamin.nguyen@solutions.co,+1 (755) 515-3629,9664 Harbor Lane,Phoenix,TN,55076,2023-10-01,Starter,4114-8249-5886-4877,06/25,Active,$1451.92,2026-02-16,
+CUST-10066,Owen Johnson,penelope.lopez@company.com,+1 (873) 271-8730,5066 Summit Drive,Los Angeles,TX,80768,2025-08-14,Enterprise,4625-7795-3373-7462,06/26,Suspended,$2671.30,2025-10-08,VIP customer
+CUST-10067,Elizabeth Martin,matthew.clark@tech.com,+1 (413) 635-1495,7552 Elm Boulevard,Philadelphia,TN,82446,2024-08-06,Business,4983-1213-5677-2316,04/25,Overdue,$3913.95,2025-09-02,
+CUST-10068,Elizabeth Brown,averyrobinson@tech.com,+1 (720) 340-5408,3077 Oak Street,Boston,TN,58992,2024-12-05,Premium,4726-7172-3151-4036,09/27,Active,$903.29,2025-09-20,Requested callback
+CUST-10069,Owen Martin,samuel_lopez55@solutions.co,+1 (327) 641-6871,4591 Park Avenue,San Diego,IL,73809,2025-05-18,Basic,4316-3637-5993-4756,08/29,Active,$4081.88,2025-06-23,Auto-renewal on
+CUST-10070,David Miller,scarlettmoore39@company.com,+1 (642) 400-3645,4211 Park Avenue,New York,CO,54802,2024-12-12,Basic,4160-9020-6525-7700,04/29,Overdue,$148.38,2025-08-23,Auto-renewal on
+CUST-10071,Owen Torres,jack_young@tech.com,+1 (890) 799-1371,1449 Summit Drive,Philadelphia,CA,64683,2024-02-18,Business,4253-6104-5035-9366,01/28,Overdue,$3293.44,2025-11-23,Requested callback
+CUST-10072,Camila Flores,harper_scott@business.org,+1 (948) 542-4414,4702 Lake Drive,Dallas,MA,30604,2024-04-03,Pro,4422-2896-1585-4180,12/25,Overdue,$1129.07,2025-11-18,Requested callback
+CUST-10073,Amelia Moore,jackson_taylor@solutions.co,+1 (913) 668-1507,7975 Valley Road,Miami,GA,85572,2024-04-06,Pro,4880-2161-1033-3398,06/28,Active,$2794.44,2025-11-18,
+CUST-10074,Sophia Harris,joseph_ramirez@gmail.com,+1 (915) 374-3951,1001 Cedar Lane,San Diego,OR,76862,2023-10-25,Pro,4138-3698-3537-7948,01/26,Overdue,$4577.63,2025-10-18,
+CUST-10075,Abigail Martin,sebastianjackson@enterprise.io,+1 (241) 363-9631,7568 Washington Street,Phoenix,GA,85424,2023-04-01,Business,4622-7451-2162-9503,05/27,Suspended,$4054.61,2025-03-16,Auto-renewal on
+CUST-10076,William Allen,benjamin_sanchez38@gmail.com,+1 (547) 821-4964,1251 Lake Drive,New York,NY,41928,2024-07-02,Premium,4152-5640-8425-3339,06/28,Cancelled,$3626.51,2025-04-14,Requested callback
+CUST-10077,Samuel Gonzalez,matthew_jones@corp.net,+1 (958) 792-9758,5554 Maple Avenue,San Diego,CO,99838,2024-05-14,Business,4820-4383-9531-3852,08/24,Active,$667.91,2026-01-22,VIP customer
+CUST-10078,Mason Scott,matthewnguyen@group.net,+1 (883) 924-5936,2183 Summit Drive,Dallas,AZ,71522,2026-02-01,Starter,4240-7816-4172-6356,04/28,Suspended,$880.42,2025-06-16,Auto-renewal on
+CUST-10079,Camila Clark,sebastian_williams@company.com,+1 (903) 567-3059,6533 Harbor Lane,Los Angeles,IL,19733,2025-01-15,Starter,4567-4482-7224-4890,12/29,Suspended,$4810.16,2025-06-30,Auto-renewal on
+CUST-10080,Evelyn Wright,abigailhill97@enterprise.io,+1 (281) 742-4240,7043 Harbor Lane,Jacksonville,AZ,34021,2024-12-06,Starter,4641-1963-2429-1234,04/28,Active,$1896.60,2026-01-16,VIP customer
+CUST-10081,Jackson Scott,mason.white30@enterprise.io,+1 (467) 333-1602,9179 Washington Street,Boston,WA,39820,2024-05-01,Basic,4371-7339-6915-4254,06/27,Active,$3212.80,2025-07-26,
+CUST-10082,Owen Scott,ava_wilson47@enterprise.io,+1 (507) 628-6866,7201 Elm Boulevard,Houston,PA,33440,2025-03-30,Business,4915-3966-8018-5921,03/29,Cancelled,$303.50,2026-01-28,Auto-renewal on
+CUST-10083,Daniel Lopez,averyscott20@yahoo.com,+1 (829) 474-1596,9635 Park Avenue,Houston,MA,97525,2025-08-30,Basic,4799-9662-9573-8577,05/28,Active,$4015.25,2025-04-19,
+CUST-10084,Alexander Perez,owen_white@gmail.com,+1 (438) 390-2820,9041 Bridge Street,Atlanta,CA,48965,2023-11-23,Pro,4396-1258-9232-6107,08/27,Active,$4618.16,2025-11-02,
+CUST-10085,Abigail Taylor,ethan.brown@corp.net,+1 (439) 612-7519,4440 Pine Road,Phoenix,CA,67734,2023-12-06,Premium,4797-3499-5584-6034,11/25,Active,$1465.24,2025-09-07,
+CUST-10086,Mia Smith,luna.anderson13@outlook.com,+1 (526) 876-2590,766 Summit Drive,Denver,FL,22944,2025-06-22,Starter,4706-6531-7901-3809,02/27,Active,$2085.15,2025-11-26,VIP customer
+CUST-10087,Sophia Clark,matthewrodriguez17@business.org,+1 (377) 522-3220,5011 Oak Street,Atlanta,CO,50364,2024-06-20,Premium,4949-1439-8407-8916,06/27,Suspended,$92.89,2025-08-15,Requested callback
+CUST-10088,Aria Clark,camilagonzalez80@solutions.co,+1 (970) 853-5149,5511 Hill Road,Miami,PA,40265,2025-03-01,Starter,4205-7141-8000-7773,05/28,Active,$2337.82,2025-08-17,
+CUST-10089,Elizabeth Torres,ariajohnson36@group.net,+1 (604) 309-7346,1425 Maple Avenue,Nashville,FL,12544,2025-10-21,Enterprise,4681-4234-3613-3301,03/28,Active,$432.43,2026-02-15,Requested callback
+CUST-10090,Mila Wilson,emmathomas@company.com,+1 (856) 370-6618,1060 Elm Boulevard,New York,PA,79134,2025-08-05,Business,4070-5899-5503-6890,05/28,Active,$1750.99,2026-01-27,
+CUST-10091,Luna Clark,sebastian.torres@tech.com,+1 (690) 443-8905,6958 Pine Road,Austin,TX,29999,2025-06-04,Enterprise,4472-5724-5849-6103,10/28,Active,$178.73,2025-08-12,
+CUST-10092,James Young,aria_lopez@enterprise.io,+1 (897) 988-3805,2564 Lake Drive,New York,FL,25718,2024-06-13,Starter,4464-1250-7082-8933,07/26,Suspended,$2688.24,2025-11-11,
+CUST-10093,Joseph Garcia,michael.wright@corp.net,+1 (805) 891-1021,6352 Bridge Street,Boston,PA,22579,2024-04-16,Basic,4595-7061-5543-9512,03/27,Active,$864.86,2026-02-23,Requested callback
+CUST-10094,Jackson White,michael.lewis71@outlook.com,+1 (794) 511-5690,3845 Cedar Lane,New York,WA,54774,2024-05-31,Pro,4709-4116-3353-7862,12/25,Active,$1829.26,2026-01-27,
+CUST-10095,Jackson Nguyen,lunawright@corp.net,+1 (310) 733-6607,3608 Park Avenue,Jacksonville,CO,96765,2026-01-14,Business,4566-6060-9745-8390,11/25,Active,$1294.79,2025-04-28,VIP customer
+CUST-10096,Emily Davis,emily_lopez27@corp.net,+1 (677) 829-4688,4911 Park Avenue,Seattle,AZ,59220,2025-11-26,Pro,4530-5979-5432-4788,09/28,Active,$937.30,2025-09-25,
+CUST-10097,Emily Rodriguez,masonscott@gmail.com,+1 (593) 346-1282,1981 Washington Street,Nashville,IL,41738,2024-11-24,Starter,4106-5142-5911-2695,06/25,Active,$2881.78,2025-04-20,Requested callback
+CUST-10098,Abigail Wilson,amelia_martinez41@business.org,+1 (353) 869-8629,1073 Park Avenue,Dallas,PA,84503,2024-09-23,Starter,4132-1311-8093-1066,03/27,Active,$804.61,2026-01-20,Requested callback
+CUST-10099,Sofia Perez,joseph_lewis@outlook.com,+1 (718) 941-4254,8803 Bridge Street,Chicago,FL,97047,2024-09-08,Basic,4113-8243-8468-5163,08/27,Suspended,$1449.26,2026-02-17,VIP customer
+CUST-10100,Aria Young,henryking@tech.com,+1 (291) 924-6227,8549 Cedar Lane,Portland,TX,20769,2024-05-09,Pro,4071-1515-4680-5503,04/25,Active,$4679.50,2026-02-06,VIP customer
+CUST-10101,Aiden Flores,ellaramirez76@tech.com,+1 (631) 531-7408,1394 Oak Street,San Jose,TN,74227,2023-06-14,Pro,4263-7506-2352-1851,09/25,Active,$4935.32,2026-01-31,Requested callback
+CUST-10102,Lucas Smith,penelope.perez@corp.net,+1 (215) 379-9168,4997 Harbor Lane,San Diego,MA,55977,2025-11-06,Enterprise,4888-4864-8218-4671,02/28,Active,$1142.97,2025-05-30,VIP customer
+CUST-10103,Owen Taylor,emma.allen@corp.net,+1 (419) 995-4839,2946 Oak Street,Philadelphia,CO,93488,2025-07-08,Premium,4012-9003-7329-4033,08/26,Suspended,$1217.41,2025-04-12,Auto-renewal on
+CUST-10104,Luna Jackson,owenmartin23@solutions.co,+1 (458) 498-5842,8490 Forest Way,Phoenix,PA,29628,2023-12-26,Pro,4792-9085-6983-3811,09/29,Active,$182.78,2026-02-23,Auto-renewal on
+CUST-10105,Mia Martinez,ava_brown@company.com,+1 (723) 260-1452,7733 Harbor Lane,Atlanta,NY,38853,2023-04-21,Pro,4193-1406-1890-4508,05/27,Active,$2627.39,2025-03-12,
+CUST-10106,Henry Hill,milaramirez@group.net,+1 (233) 771-4843,1285 Elm Boulevard,Portland,CA,61120,2023-08-17,Enterprise,4456-1384-2327-1231,03/24,Overdue,$2630.78,2025-05-19,VIP customer
+CUST-10107,Michael Anderson,masondavis80@corp.net,+1 (907) 242-1229,4867 Forest Way,Austin,GA,43624,2025-01-16,Premium,4299-1389-3001-5022,11/24,Active,$2632.63,2026-02-06,Referred by partner
+CUST-10108,James Gonzalez,sofiaharris@gmail.com,+1 (785) 888-4115,113 Cedar Lane,Portland,TX,54307,2023-12-06,Basic,4062-7907-1332-5276,09/26,Suspended,$382.58,2025-05-26,Referred by partner
+CUST-10109,Aiden Thompson,mila_wright@outlook.com,+1 (571) 955-3725,8670 Cedar Lane,Houston,NY,47212,2024-12-14,Starter,4871-9993-2682-9884,10/26,Active,$4931.36,2025-04-09,
+CUST-10110,Emma Thomas,emily_clark34@enterprise.io,+1 (623) 935-4711,3629 Park Avenue,Phoenix,CA,24322,2023-03-21,Starter,4093-2082-4720-8885,01/29,Cancelled,$754.74,2025-06-03,Requested callback
+CUST-10111,Michael Perez,avery_martinez@group.net,+1 (229) 622-7171,5545 Valley Road,Houston,FL,51510,2024-12-07,Pro,4900-9644-3074-7233,12/29,Active,$2054.06,2025-07-23,
+CUST-10112,Camila Wilson,ameliajackson@outlook.com,+1 (551) 350-7192,8635 Hill Road,Seattle,CA,90639,2023-04-09,Basic,4070-7520-3050-8664,11/26,Cancelled,$708.15,2026-02-19,Requested callback
+CUST-10113,Oliver Lewis,william.flores10@corp.net,+1 (714) 457-8200,3492 Cedar Lane,Boston,IL,65937,2024-09-12,Business,4073-7907-6142-1845,09/27,Overdue,$2242.92,2025-03-05,
+CUST-10114,Sophia Rodriguez,lunajones60@enterprise.io,+1 (892) 291-9734,3875 Cedar Lane,Seattle,TX,47735,2024-11-19,Enterprise,4797-5541-5854-1871,09/26,Overdue,$3957.66,2025-11-17,
+CUST-10115,Avery Martinez,camilatorres@enterprise.io,+1 (773) 864-7950,2708 Washington Street,Denver,CA,31148,2025-09-03,Basic,4445-1356-8915-6092,04/25,Overdue,$488.53,2026-01-27,VIP customer
+CUST-10116,Elizabeth Nguyen,camila.lopez@solutions.co,+1 (907) 678-6884,6555 Valley Road,Austin,CA,23415,2024-05-03,Business,4593-5095-8851-1071,07/26,Active,$811.36,2025-07-03,Requested callback
+CUST-10117,Evelyn Walker,joseph.anderson76@outlook.com,+1 (259) 903-4971,5708 Hill Road,Nashville,AZ,25396,2024-10-13,Basic,4433-6238-2332-8137,04/24,Active,$3356.47,2026-01-05,Requested callback
+CUST-10118,Emma Harris,harpertaylor@company.com,+1 (370) 340-7532,819 Cedar Lane,Austin,CA,96152,2026-01-11,Starter,4931-7437-2673-6754,04/24,Active,$3592.17,2026-01-13,
+CUST-10119,Camila Torres,henry.davis47@business.org,+1 (720) 755-8660,335 Valley Road,New York,PA,76585,2025-08-15,Starter,4115-3226-6357-7992,07/24,Suspended,$1749.79,2025-06-08,
+CUST-10120,Lucas Martin,mia_brown@corp.net,+1 (895) 720-8160,9888 Bridge Street,Boston,OR,20169,2023-11-02,Enterprise,4193-3501-5632-7433,10/28,Active,$484.43,2025-08-05,
+CUST-10121,Amelia Young,davidhernandez@business.org,+1 (990) 333-5483,7295 Oak Street,Philadelphia,PA,38425,2024-07-30,Starter,4024-5512-5420-1681,03/25,Active,$419.85,2025-04-02,VIP customer
+CUST-10122,Luna Rodriguez,harper.wright26@enterprise.io,+1 (437) 807-6766,5415 Lake Drive,Chicago,FL,88113,2023-11-01,Business,4189-5564-7284-6788,12/27,Active,$2470.45,2025-12-27,VIP customer
+CUST-10123,Camila Davis,oliverlee@corp.net,+1 (342) 840-1434,3123 Cedar Lane,Boston,NY,88596,2024-01-04,Enterprise,4168-9117-4387-1281,02/26,Active,$3620.09,2026-01-20,
+CUST-10124,Penelope Flores,luna.king@enterprise.io,+1 (945) 771-6942,5962 Cedar Lane,Chicago,PA,47625,2024-08-24,Premium,4942-7960-5222-6189,12/28,Active,$2948.06,2025-07-04,Referred by partner
+CUST-10125,Samuel Hill,samuelmoore5@corp.net,+1 (604) 418-8826,7824 Washington Street,New York,IL,77921,2025-07-11,Pro,4039-5755-7473-9041,12/25,Active,$2923.95,2026-02-07,VIP customer
+CUST-10126,Daniel Martinez,joseph.thomas@tech.com,+1 (678) 239-6367,7950 Lake Drive,Philadelphia,OR,33835,2024-03-17,Pro,4850-7629-2983-3987,05/25,Active,$627.99,2025-09-24,VIP customer
+CUST-10127,Jack Nguyen,sebastian_walker12@company.com,+1 (765) 268-7032,2772 Lake Drive,San Diego,NY,38371,2025-12-20,Basic,4824-9273-2528-8309,02/24,Active,$2846.55,2025-04-28,Auto-renewal on
+CUST-10128,Sebastian Nguyen,ameliasanchez9@outlook.com,+1 (544) 452-5524,8352 River Lane,Denver,AZ,75073,2025-12-18,Business,4179-9139-8016-4755,10/28,Active,$1784.16,2025-10-29,VIP customer
+CUST-10129,Mason Sanchez,ella.nguyen@business.org,+1 (292) 856-1784,4609 Bridge Street,Austin,TN,87829,2023-12-30,Starter,4607-1557-2948-8032,03/29,Cancelled,$3657.82,2025-09-05,Referred by partner
+CUST-10130,Matthew Thompson,owen.wright@business.org,+1 (623) 273-8953,8879 Cedar Lane,Atlanta,TN,99975,2024-12-28,Starter,4167-2793-2030-7955,12/27,Active,$3763.52,2025-12-21,VIP customer
+CUST-10131,Luna Perez,james_martin69@gmail.com,+1 (387) 927-8827,9899 Elm Boulevard,Portland,OR,60692,2024-08-09,Starter,4334-8404-2059-8905,12/29,Overdue,$4995.61,2025-07-07,Referred by partner
+CUST-10132,Ava Anderson,william_martinez37@corp.net,+1 (608) 538-1754,5427 Maple Avenue,Chicago,MA,89134,2024-10-09,Starter,4559-8241-2973-8042,10/26,Active,$3436.80,2025-05-19,VIP customer
+CUST-10133,David Rodriguez,elizabeth_clark@outlook.com,+1 (440) 467-6674,1359 Washington Street,Houston,TN,36580,2025-10-10,Premium,4478-1678-6469-2349,03/28,Active,$1724.38,2025-12-10,
+CUST-10134,William Davis,alexander.miller9@company.com,+1 (752) 363-6842,8689 Elm Boulevard,Atlanta,WA,97849,2023-10-09,Premium,4563-7758-6286-2052,12/24,Active,$2429.04,2025-10-21,Auto-renewal on
+CUST-10135,Ethan Lee,emily_sanchez@yahoo.com,+1 (957) 760-3592,1535 Washington Street,Denver,AZ,23016,2025-03-29,Starter,4462-1940-5584-3828,08/24,Active,$4605.81,2025-05-11,
+CUST-10136,Sofia King,amelia_sanchez93@business.org,+1 (693) 684-1691,1132 Washington Street,New York,AZ,93145,2024-01-20,Pro,4660-9366-9908-5665,07/27,Cancelled,$3076.40,2026-02-18,Referred by partner
+CUST-10137,Jackson Wright,scarlett.sanchez@solutions.co,+1 (698) 264-8558,4489 Washington Street,Denver,NY,91891,2025-05-05,Pro,4583-4762-1233-5016,07/29,Active,$4756.00,2025-09-08,Auto-renewal on
+CUST-10138,Mason Torres,harper.wright@group.net,+1 (201) 699-8763,1929 Hill Road,Philadelphia,MA,60612,2023-03-17,Enterprise,4455-9539-8063-8271,04/29,Active,$1591.74,2025-10-27,Referred by partner
+CUST-10139,Scarlett Johnson,scarlettjackson46@business.org,+1 (483) 332-8537,7069 Lake Drive,Austin,CO,76609,2025-09-07,Business,4942-5592-9324-9440,08/25,Cancelled,$2371.06,2025-03-10,
+CUST-10140,Owen Scott,ella_davis6@outlook.com,+1 (602) 592-8781,8837 Bridge Street,Miami,NY,37891,2024-09-05,Enterprise,4390-1759-4875-4018,02/25,Cancelled,$4012.68,2025-06-26,VIP customer
+CUST-10141,James Davis,luna.clark@company.com,+1 (379) 701-1514,4856 Maple Avenue,Phoenix,NY,57031,2024-11-07,Business,4093-1459-5766-2907,01/26,Overdue,$3978.18,2025-09-18,
+CUST-10142,Jackson Jones,luna_scott@solutions.co,+1 (339) 912-4482,5872 Elm Boulevard,San Jose,TX,64617,2025-03-17,Enterprise,4047-4863-1564-8192,10/24,Active,$1547.63,2025-09-06,Requested callback
+CUST-10143,Emma Thompson,isabella_garcia@corp.net,+1 (303) 364-1237,4222 Valley Road,Houston,CO,81096,2024-01-16,Starter,4459-8916-4606-2519,12/25,Overdue,$4367.06,2025-12-22,
+CUST-10144,James Wright,oliver.flores@corp.net,+1 (307) 559-3934,6885 Summit Drive,Dallas,TN,93634,2025-08-13,Starter,4441-3926-6912-8268,04/28,Cancelled,$2403.95,2026-02-16,VIP customer
+CUST-10145,Avery Ramirez,matthew.thompson73@corp.net,+1 (894) 906-1416,7986 Washington Street,San Diego,NY,27901,2024-01-10,Starter,4232-2556-5492-1518,07/29,Overdue,$1122.68,2025-10-11,Requested callback
+CUST-10146,Harper Ramirez,luna_perez@group.net,+1 (682) 854-1016,6725 Oak Street,Jacksonville,OR,28719,2024-09-01,Enterprise,4735-4268-3493-8348,04/26,Active,$4295.35,2025-12-15,Requested callback
+CUST-10147,Jackson Anderson,ethan_torres@solutions.co,+1 (584) 321-1649,6062 Pine Road,Atlanta,MA,98067,2024-04-10,Enterprise,4159-6545-7965-6172,03/25,Cancelled,$3849.04,2026-02-12,
+CUST-10148,Harper Walker,abigail_smith40@outlook.com,+1 (656) 840-7784,350 Lake Drive,Denver,TX,34424,2025-09-28,Enterprise,4580-1053-3521-4060,06/25,Cancelled,$898.23,2025-11-28,VIP customer
+CUST-10149,Evelyn Clark,camilascott@group.net,+1 (714) 970-5029,9287 Pine Road,San Diego,NY,61967,2025-03-03,Premium,4189-5896-2046-2684,07/26,Active,$2219.65,2025-03-17,VIP customer
+CUST-10150,David Flores,alexander.hernandez34@outlook.com,+1 (915) 643-6398,1918 Harbor Lane,Los Angeles,CO,53540,2025-07-07,Pro,4358-2579-8252-3344,12/26,Overdue,$4846.08,2025-12-25,
